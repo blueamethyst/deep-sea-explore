@@ -7,9 +7,10 @@ import * as THREE from 'three';
 import { clone as cloneSkinned } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { getModelEntry, isGrounded, normalizeModel } from '@/lib/models3d';
+import PhotoBillboard from './PhotoBillboard';
 import { DESPAWN_DIST, MAX_AGE_S, SPOT_HALF_ANGLE, SPOT_RANGE, type Spawn3D } from './spawn3d';
 
-/** GLB 가 없을 때의 자리표시자: 길이 sizeM 의 물고기 모양 (+Z 가 정면) */
+/** 사진도 없을 때의 최종 자리표시자: 길이 sizeM 의 물고기 모양 (+Z 가 정면) */
 function PlaceholderFish({ sizeM, id }: { sizeM: number; id: string }) {
   const color = useMemo(() => {
     let h = 0;
@@ -86,7 +87,13 @@ export default function CreatureModel({ spawn, onDiscover, onGone }: Props) {
   const found = useRef(false);
   const { creature, sizeM } = spawn;
   const entry = getModelEntry(creature.id);
+  // 폴백 순서: GLB -> 사진 빌보드 -> 도형 자리표시자
   const placeholder = <PlaceholderFish sizeM={sizeM} id={creature.id} />;
+  const noModel = creature.photo_url ? (
+    <PhotoBillboard photoUrl={creature.photo_url} sizeM={sizeM} fallback={placeholder} />
+  ) : (
+    placeholder
+  );
 
   useFrame(({ camera }, dt) => {
     const o = g.current;
@@ -96,7 +103,7 @@ export default function CreatureModel({ spawn, onDiscover, onGone }: Props) {
     spawn.pos.addScaledVector(spawn.vel, dt);
     const t = age.current + spawn.phase;
     const wob = creature.animation_type === 'swim_wiggle' ? 0.5 : 0.15;
-    o.position.set(spawn.pos.x, spawn.pos.y + Math.sin(t * 0.8) * sizeM * 0.15, spawn.pos.z);
+    o.position.set(spawn.pos.x, spawn.pos.y + (spawn.grounded ? 0 : Math.sin(t * 0.8) * sizeM * 0.15), spawn.pos.z);
     o.rotation.set(0, Math.atan2(spawn.vel.x, spawn.vel.z) + Math.sin(t * 3) * wob * 0.15, Math.sin(t * 1.5) * 0.05);
 
     _to.copy(o.position).sub(camera.position);
@@ -115,13 +122,13 @@ export default function CreatureModel({ spawn, onDiscover, onGone }: Props) {
   return (
     <group ref={g}>
       {entry ? (
-        <LoadBoundary fallback={placeholder}>
-          <Suspense fallback={placeholder}>
+        <LoadBoundary fallback={noModel}>
+          <Suspense fallback={noModel}>
             <GlbBody url={entry.url} yaw={entry.yaw} sizeM={sizeM} grounded={isGrounded(creature.animation_type)} />
           </Suspense>
         </LoadBoundary>
       ) : (
-        placeholder
+        noModel
       )}
     </group>
   );
