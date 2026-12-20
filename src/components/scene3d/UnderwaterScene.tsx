@@ -4,7 +4,9 @@ import { useMemo, useRef } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
-import { ZONES } from '@/types/creature';
+import { ZONES, type Zone } from '@/types/creature';
+import { allCreatures } from '@/data/creatures';
+import CreatureField from './CreatureField';
 
 const MAX_DEPTH = ZONES[ZONES.length - 1].depth_max;
 
@@ -47,30 +49,6 @@ function MarineSnow({ count = 800 }: { count?: number }) {
   );
 }
 
-/** 임시 생물: 실제 GLB로 교체 전 자리표시자 (타원체 + 꼬리) */
-function PlaceholderFish({ seed }: { seed: number }) {
-  const g = useRef<THREE.Group>(null);
-  const r = 4 + (seed % 5);
-  useFrame(({ clock }) => {
-    const t = clock.elapsedTime * 0.25 + seed;
-    if (!g.current) return;
-    g.current.position.set(Math.cos(t) * r, Math.sin(t * 0.7) * 1.5 - 1, Math.sin(t) * r - 6);
-    g.current.rotation.y = -t + Math.PI;
-  });
-  return (
-    <group ref={g}>
-      <mesh scale={[1.2, 0.5, 0.4]}>
-        <sphereGeometry args={[0.6, 24, 16]} />
-        <meshStandardMaterial color="#ff9f43" roughness={0.5} />
-      </mesh>
-      <mesh position={[-0.9, 0, 0]} rotation={[0, 0, Math.PI / 2]}>
-        <coneGeometry args={[0.3, 0.5, 4]} />
-        <meshStandardMaterial color="#ee5253" />
-      </mesh>
-    </group>
-  );
-}
-
 function Rig({ depth }: { depth: number }) {
   const light = useRef<THREE.SpotLight>(null);
   useFrame(({ scene: s, camera }) => {
@@ -93,14 +71,24 @@ function Rig({ depth }: { depth: number }) {
   );
 }
 
-export default function UnderwaterScene({ depth }: { depth: number }) {
+interface SceneProps {
+  depth: number;
+  zone: Zone;
+  oceanId?: string;
+  season?: string;
+  collectedIds?: Set<string>;
+  onDiscover?: (creatureId: string) => void;
+}
+
+const NO_IDS = new Set<string>();
+const noop = () => {};
+
+export default function UnderwaterScene({ depth, zone, oceanId = 'pacific', season = 'summer', collectedIds = NO_IDS, onDiscover = noop }: SceneProps) {
   return (
     <Canvas camera={{ fov: 70, position: [0, 0, 0.01] }} dpr={[1, 2]}>
       <Rig depth={depth} />
       <MarineSnow />
-      {[0, 1, 2, 3, 4].map((i) => (
-        <PlaceholderFish key={i} seed={i * 1.7} />
-      ))}
+      <CreatureField key={zone} /* 존 변경 시 재마운트로 이전 생물 제거 (2D 훅과 동일) */ creatures={allCreatures} zone={zone} oceanId={oceanId} season={season} collectedIds={collectedIds} onDiscover={onDiscover} />
       {/* 드래그로 둘러보기. 줌·이동은 막아 어린이 조작 단순화 */}
       <OrbitControls enablePan={false} enableZoom={false} rotateSpeed={-0.4} target={[0, 0, 0]} />
     </Canvas>
