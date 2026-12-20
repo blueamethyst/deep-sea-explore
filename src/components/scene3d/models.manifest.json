@@ -1,1 +1,5 @@
-{}
+{
+  "capybara": "/models/capybara.glb",
+  "clownfish": "/models/clownfish.glb",
+  "scarlet_macaw": "/models/scarlet_macaw.glb"
+}

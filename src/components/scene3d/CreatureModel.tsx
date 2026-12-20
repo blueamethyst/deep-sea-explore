@@ -37,7 +37,15 @@ const extendLoader = (l: { setMeshoptDecoder: (d: unknown) => unknown }) => {
 function GlbBody({ url, yaw, sizeM, grounded }: { url: string; yaw: number; sizeM: number; grounded: boolean }) {
   // Draco 금지(iPad 메모리): useDraco=false, meshopt 는 three 예제 디코더 사용
   const gltf = useGLTF(url, false, true, extendLoader);
-  const root = useMemo(() => cloneSkinned(gltf.scene), [gltf.scene]);
+  const root = useMemo(() => {
+    const r = cloneSkinned(gltf.scene);
+    // TRELLIS GLB는 metallicFactor 기본값(1)이라 환경맵 없이 검게 나옴 → 비금속으로 고정
+    r.traverse((o) => {
+      const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined;
+      if (m && 'metalness' in m) { m.metalness = 0; m.roughness = Math.max(m.roughness, 0.6); }
+    });
+    return r;
+  }, [gltf.scene]);
   const { scale, offset } = useMemo(() => normalizeModel(root, sizeM, grounded), [root, sizeM, grounded]);
   const ref = useRef<THREE.Group>(null);
   const { actions, names } = useAnimations(gltf.animations, ref);
