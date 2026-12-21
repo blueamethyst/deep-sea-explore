@@ -132,49 +132,85 @@ function floorCanvas() {
   return c;
 }
 
-/** 해저: 카메라 xz 를 따라다니는 평면 + 월드 고정 텍스처. 안개 때문에 근접해야만 보인다 */
+function patchCanvas() {
+  // 저해상도 랜덤 -> 부드럽게 확대 -> 문턱값으로 얼룩(자갈 패치) 마스크. alphaMap 은 녹색 채널을 쓴다
+  const lo = document.createElement('canvas'); lo.width = lo.height = 8;
+  const g0 = lo.getContext('2d')!;
+  const r = seeded(555);
+  for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) { const v = Math.floor(r() * 255); g0.fillStyle = `rgb(${v},${v},${v})`; g0.fillRect(x, y, 1, 1); }
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const g = c.getContext('2d')!;
+  g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
+  g.drawImage(lo, 0, 0, 128, 128);
+  const img = g.getImageData(0, 0, 128, 128);
+  for (let i = 0; i < img.data.length; i += 4) {
+    const t = THREE.MathUtils.smoothstep(img.data[i] / 255, 0.42, 0.6) * 255;
+    img.data[i] = img.data[i + 1] = img.data[i + 2] = t; img.data[i + 3] = 255;
+  }
+  g.putImageData(img, 0, 0);
+  return c;
+}
+
+/** 해저: 카메라 xz 를 따라다니는 평면 + 월드 고정 텍스처(모래 PBR) 위에 자갈·산호 패치(gravel_coral)를 얼룩으로 섞어 변주 */
 export function SeaFloor() {
   const mesh = useRef<THREE.Mesh>(null);
   const proc = useRef<THREE.CanvasTexture>(null);
-  const sand = useRef<THREE.Texture[]>([]);
+  const patch = useRef<THREE.CanvasTexture>(null);
+  const loaded = useRef<{ t: THREE.Texture; k: number }[]>([]);
   const [ready, setReady] = useState<THREE.Texture[] | null>(null);
   const canvas = useMemo(() => floorCanvas(), []);
-  // Poly Haven CC0 모래 텍스처(public/env/textures). 로드 전·실패 시 절차적 텍스처 유지
+  const mask = useMemo(() => patchCanvas(), []);
+  // Poly Haven CC0 텍스처(public/env/textures). 로드 전·실패 시 절차적 텍스처 유지
   useEffect(() => {
     const loader = new THREE.TextureLoader();
-    const load = (n: string, srgb: boolean) =>
-      loader.loadAsync(`/env/textures/sand_damp_${n}.webp`).then((t) => {
+    const load = (name: string, srgb: boolean, tiles: number) =>
+      loader.loadAsync(`/env/textures/${name}.webp`).then((t) => {
         t.wrapS = t.wrapT = THREE.RepeatWrapping;
-        t.repeat.set(SUB.FLOOR_TILES, SUB.FLOOR_TILES);
+        t.repeat.set(tiles, tiles);
         if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+        loaded.current.push({ t, k: tiles / 600 });
         return t;
       });
     let dead = false;
-    Promise.all([load('diff', true), load('nor', false), load('rough', false)])
-      .then((t) => { if (dead) return t.forEach((x) => x.dispose()); sand.current = t; setReady(t); })
+    const T = SUB.FLOOR_TILES;
+    Promise.all([
+      load('sand_damp_diff', true, T), load('sand_damp_nor', false, T), load('sand_damp_rough', false, T),
+      load('gravel_coral_diff', true, T * 1.3), load('gravel_coral_nor', false, T * 1.3), load('gravel_coral_rough', false, T * 1.3),
+    ])
+      .then((t) => { if (dead) return t.forEach((x) => x.dispose()); setReady(t); })
       .catch(() => {});
-    return () => { dead = true; sand.current.forEach((x) => x.dispose()); };
+    return () => { dead = true; loaded.current.forEach((x) => x.t.dispose()); loaded.current = []; };
   }, []);
   useFrame(({ camera }) => {
     const m = mesh.current;
     if (!m) return;
     m.visible = camera.position.y - GROUND_Y < 60; // 멀면 그리지 않음
     m.position.set(camera.position.x, GROUND_Y, camera.position.z);
-    const k = SUB.FLOOR_TILES / 600; // 월드 고정: 평면 이동량만큼 UV 오프셋
     proc.current?.offset.set(camera.position.x / 4, -camera.position.z / 4);
-    sand.current.forEach((t) => t.offset.set(camera.position.x * k, -camera.position.z * k));
+    patch.current?.offset.set(camera.position.x / 40, -camera.position.z / 40);
+    loaded.current.forEach(({ t, k }) => t.offset.set(camera.position.x * k, -camera.position.z * k)); // 월드 고정
   });
   return (
-    <mesh ref={mesh} rotation-x={-Math.PI / 2}>
-      <planeGeometry args={[600, 600]} />
-      {ready ? (
-        <meshStandardMaterial key="sand" map={ready[0]} normalMap={ready[1]} roughnessMap={ready[2]} emissive="#2a2218" />
-      ) : (
-        <meshStandardMaterial key="proc" roughness={1} emissive="#3a2e22">
-          <canvasTexture ref={proc} attach="map" args={[canvas]} wrapS={THREE.RepeatWrapping} wrapT={THREE.RepeatWrapping} repeat={[150, 150]} colorSpace={THREE.SRGBColorSpace} />
-        </meshStandardMaterial>
-      )}
-    </mesh>
+    <group>
+      <mesh ref={mesh} rotation-x={-Math.PI / 2}>
+        <planeGeometry args={[600, 600]} />
+        {ready ? (
+          <meshStandardMaterial key="sand" map={ready[0]} normalMap={ready[1]} roughnessMap={ready[2]} emissive="#2a2218" />
+        ) : (
+          <meshStandardMaterial key="proc" roughness={1} emissive="#3a2e22">
+            <canvasTexture ref={proc} attach="map" args={[canvas]} wrapS={THREE.RepeatWrapping} wrapT={THREE.RepeatWrapping} repeat={[150, 150]} colorSpace={THREE.SRGBColorSpace} />
+          </meshStandardMaterial>
+        )}
+        {ready && (
+          <mesh position={[0, 0, 0.03]}>
+            <planeGeometry args={[600, 600]} />
+            <meshStandardMaterial map={ready[3]} normalMap={ready[4]} roughnessMap={ready[5]} emissive="#262018" transparent depthWrite={false} polygonOffset polygonOffsetFactor={-2}>
+              <canvasTexture ref={patch} attach="alphaMap" args={[mask]} wrapS={THREE.RepeatWrapping} wrapT={THREE.RepeatWrapping} repeat={[15, 15]} />
+            </meshStandardMaterial>
+          </mesh>
+        )}
+      </mesh>
+    </group>
   );
 }
 
