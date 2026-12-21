@@ -4,5 +4,7 @@
   "scarlet_macaw": "/models/scarlet_macaw.glb",
   "bottlenose_dolphin": "/models/bottlenose_dolphin.glb",
   "great_white_shark": "/models/great_white_shark.glb",
-  "green_sea_turtle": "/models/green_sea_turtle.glb"
+  "green_sea_turtle": "/models/green_sea_turtle.glb",
+  "seahorse": "/models/seahorse.glb",
+  "starfish": "/models/starfish.glb"
 }
