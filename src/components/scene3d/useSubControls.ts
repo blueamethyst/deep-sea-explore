@@ -7,9 +7,11 @@ import { SUB } from './subConfig';
 export interface SubInput {
   pitch: number;
   roll: number;
+  speed: number; // 속도 배율 (SPEED_STEPS 중 하나)
 }
 export type ControlMode = 'idle' | 'sensor' | 'stick';
 
+export const SPEED_STEPS = [0.25, 0.5, 1, 1.5, 2] as const;
 const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v));
 
 /** 데드존 + 포화 + 제곱 곡선 (미세 조작이 쉽도록) */
@@ -47,12 +49,20 @@ const screenAngle = () =>
 
 /** 센서·키보드·가상 조이스틱 입력을 {pitch, roll} 하나로 합친다 */
 export function useSubControls() {
-  const input = useRef<SubInput>({ pitch: 0, roll: 0 });
+  const input = useRef<SubInput>({ pitch: 0, roll: 0, speed: 1 });
   const keys = useRef(new Set<string>());
   const stick = useRef({ x: 0, y: 0 });
   const sensor = useRef({ pitch: 0, roll: 0 });
   const stopSensor = useRef<() => void>(() => {});
   const [mode, setMode] = useState<ControlMode>('idle');
+  const [speedIdx, setSpeedIdx] = useState(2);
+  const stepSpeed = useCallback((dir: 1 | -1) => {
+    setSpeedIdx((i) => {
+      const n = clamp(i + dir, 0, SPEED_STEPS.length - 1);
+      input.current.speed = SPEED_STEPS[n];
+      return n;
+    });
+  }, []);
 
   const refresh = useCallback(() => {
     const k = keys.current;
@@ -66,6 +76,8 @@ export function useSubControls() {
     const norm = (e: KeyboardEvent) => (e.key.length === 1 ? e.key.toLowerCase() : e.key);
     const down = (e: KeyboardEvent) => {
       const k = norm(e);
+      if (k === '+' || k === '=') return stepSpeed(1);
+      if (k === '-' || k === '_') return stepSpeed(-1);
       if (!['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'w', 'a', 's', 'd'].includes(k)) return;
       e.preventDefault();
       keys.current.add(k);
@@ -88,7 +100,7 @@ export function useSubControls() {
       window.removeEventListener('blur', blur);
       stopSensor.current();
     };
-  }, [refresh]);
+  }, [refresh, stepSpeed]);
 
   /** "출발" 버튼(사용자 동작)에서 호출: iOS 센서 권한 요청 후 센서 시작, 거부·미지원이면 조이스틱 */
   const start = useCallback(async () => {
@@ -151,5 +163,5 @@ export function useSubControls() {
     [refresh],
   );
 
-  return { input, mode, start, setStick };
+  return { input, mode, start, setStick, speed: SPEED_STEPS[speedIdx], stepSpeed };
 }

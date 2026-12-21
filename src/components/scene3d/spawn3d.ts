@@ -89,7 +89,8 @@ export const JUNGLE_SPAWN_MS = [JUNGLE_SPAWN_INTERVAL_MIN_MS, JUNGLE_SPAWN_INTER
 export function makeSpawn(creature: Subject3D, camPos: THREE.Vector3, camQuat: THREE.Quaternion, key: string, groundY?: number): Spawn3D {
   const sizeM = sizeToMeters(creature.size_cm);
   const minD = THREE.MathUtils.clamp(sizeM * 1.2, MIN_SPAWN_DIST, SPOT_RANGE);
-  const dist = minD + 2 + Math.random() * 10;
+  // 작은 생물일수록 가까이(몸길이의 약 6배), 큰 생물은 멀리 배치해 무슨 생물인지 알아볼 수 있게 한다
+  const dist = Math.max(minD + 1, THREE.MathUtils.clamp(sizeM * 6, 3, 14) * (0.8 + Math.random() * 0.4));
   const a = Math.sqrt(Math.random()) * CONE_HALF_ANGLE; // 원뿔 내 균일 분포
   const b = Math.random() * Math.PI * 2;
   const dir = new THREE.Vector3(Math.sin(a) * Math.cos(b), Math.sin(a) * Math.sin(b), -Math.cos(a)).applyQuaternion(camQuat);

@@ -14,7 +14,7 @@ const INIT: SubState = { depth: 0, vspeed: 0, pitchDeg: 0, rollDeg: 0, pressure:
 const zoneOf = (depth: number) => ZONES.find((z) => depth <= z.depth_max) ?? ZONES[ZONES.length - 1];
 
 export default function Explore3DPage() {
-  const { input, mode, start, setStick } = useSubControls();
+  const { input, mode, start, setStick, speed, stepSpeed } = useSubControls();
   const [running, setRunning] = useState(false);
   const [hud, setHud] = useState<SubState>(INIT);
   const [banner, setBanner] = useState<{ id: string; name: string } | null>(null);
@@ -91,9 +91,17 @@ export default function Explore3DPage() {
         )}
       </AnimatePresence>
 
+      {running && (
+        <div className="absolute right-4 top-4 flex items-center gap-2 rounded-full bg-black/40 px-2 py-1 text-white">
+          <button aria-label="느리게" onClick={() => stepSpeed(-1)} className="h-11 w-11 rounded-full bg-white/20 text-2xl active:scale-90">−</button>
+          <div className="w-16 text-center text-sm">속도 ×{speed}</div>
+          <button aria-label="빠르게" onClick={() => stepSpeed(1)} className="h-11 w-11 rounded-full bg-white/20 text-2xl active:scale-90">+</button>
+        </div>
+      )}
+
       {running && mode === 'stick' && coarse && <Joystick onChange={setStick} />}
       {running && !coarse && (
-        <div className="pointer-events-none absolute bottom-4 left-4 text-sm text-white/80">방향키/WASD: ↑ 하강 · ↓ 상승 · ←→ 회전</div>
+        <div className="pointer-events-none absolute bottom-4 left-4 text-sm text-white/80">방향키/WASD: ↑ 하강 · ↓ 상승 · ←→ 회전 · +/− 속도</div>
       )}
 
       {!running && (

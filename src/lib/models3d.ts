@@ -21,7 +21,7 @@ export function getModelEntry(id: string): ModelEntry | null {
 
 /** size_cm -> 월드 길이(m). 1 unit = 1 m. 극단값은 장면이 깨지지 않게 제한 */
 export function sizeToMeters(sizeCm: number): number {
-  return THREE.MathUtils.clamp(sizeCm / 100, 0.03, 30);
+  return THREE.MathUtils.clamp(sizeCm / 100, 0.12, 30);
 }
 
 /** 바닥에 붙어 움직이는 종류는 발 밑(bbox 최저점)을 기준점으로 삼는다 */

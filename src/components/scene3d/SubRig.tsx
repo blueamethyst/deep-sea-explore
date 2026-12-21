@@ -51,16 +51,16 @@ export default function SubRig({ inputRef, running, envRef, onState }: Props) {
     const dt = Math.min(rawDt, 0.1);
     const st = s.current;
     st.t += dt;
-    const { pitch, roll } = running ? inputRef.current : { pitch: 0, roll: 0 };
+    const { pitch, roll, speed } = running ? inputRef.current : { pitch: 0, roll: 0, speed: 1 };
     const k = 1 - Math.exp(-dt / SUB.SMOOTH_TAU);
 
-    const vyTarget = pitch > 0 ? -pitch * SUB.MAX_DESCENT : -pitch * SUB.MAX_ASCENT;
+    const vyTarget = (pitch > 0 ? -pitch * SUB.MAX_DESCENT : -pitch * SUB.MAX_ASCENT) * speed;
     st.vy += (vyTarget - st.vy) * k;
     st.turn += (roll * THREE.MathUtils.degToRad(SUB.MAX_TURN_DEG) - st.turn) * k;
     st.yaw -= st.turn * dt; // +y 회전은 좌회전이므로 우회전(roll+)은 yaw 감소
     if (running) {
-      st.x += -Math.sin(st.yaw) * SUB.CRUISE * dt;
-      st.z += -Math.cos(st.yaw) * SUB.CRUISE * dt;
+      st.x += -Math.sin(st.yaw) * SUB.CRUISE * speed * dt;
+      st.z += -Math.cos(st.yaw) * SUB.CRUISE * speed * dt;
       st.y += st.vy * dt;
     }
     // 수면 상한 / 해저 하한 (뚫고 나가지 않음)
@@ -82,7 +82,7 @@ export default function SubRig({ inputRef, running, envRef, onState }: Props) {
       st.z,
     );
     _euler.set(
-      THREE.MathUtils.clamp(Math.atan2(st.vy, SUB.CRUISE), -SUB.PITCH_MAX, SUB.PITCH_MAX), // 시선 = 실제 진행 방향(수평 순항 + 수직 속도)
+      THREE.MathUtils.clamp(Math.atan2(st.vy, SUB.CRUISE * speed), -SUB.PITCH_MAX, SUB.PITCH_MAX), // 시선 = 실제 진행 방향(수평 순항 + 수직 속도)
       st.yaw,
       -(st.turn / THREE.MathUtils.degToRad(SUB.MAX_TURN_DEG)) * SUB.BANK_MAX,
     );
