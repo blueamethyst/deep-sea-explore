@@ -29,7 +29,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "clownfish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Clown_fish_in_the_Andaman_Coral_Reef.jpg/400px-Clown_fish_in_the_Andaman_Coral_Reef.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Clown_fish_in_the_Andaman_Coral_Reef.jpg/500px-Clown_fish_in_the_Andaman_Coral_Reef.jpg",
     "photo_credit": "Wikipedia: Ocellaris clownfish"
   },
   {
@@ -65,7 +65,7 @@
     "animation_type": "pulse",
     "svg_id": "jellyfish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Aurelia_aurita_%28Cnidaria%29_Luc_Viatour.jpg/400px-Aurelia_aurita_%28Cnidaria%29_Luc_Viatour.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Aurelia_aurita_%28Cnidaria%29_Luc_Viatour.jpg/500px-Aurelia_aurita_%28Cnidaria%29_Luc_Viatour.jpg",
     "photo_credit": "Wikipedia: Aurelia aurita"
   },
   {
@@ -99,7 +99,7 @@
     "animation_type": "swim_glide",
     "svg_id": "sea_turtle",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/400px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/500px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
     "photo_credit": "Wikipedia: Green sea turtle"
   },
   {
@@ -135,7 +135,7 @@
     "animation_type": "swim_glide",
     "svg_id": "dolphin",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Tursiops_truncatus_01-cropped.jpg/400px-Tursiops_truncatus_01-cropped.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Tursiops_truncatus_01-cropped.jpg/500px-Tursiops_truncatus_01-cropped.jpg",
     "photo_credit": "Wikipedia: Common bottlenose dolphin"
   },
   {
@@ -169,7 +169,7 @@
     "animation_type": "swim_glide",
     "svg_id": "whale_shark",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/White_shark.jpg/400px-White_shark.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/White_shark.jpg/500px-White_shark.jpg",
     "photo_credit": "Wikipedia: Great white shark"
   },
   {
@@ -204,7 +204,7 @@
     "animation_type": "swim_glide",
     "svg_id": "humpback_whale",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Humpback_Whale_underwater_shot.jpg/400px-Humpback_Whale_underwater_shot.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Humpback_Whale_underwater_shot.jpg/500px-Humpback_Whale_underwater_shot.jpg",
     "photo_credit": "Wikipedia: Humpback whale"
   },
   {
@@ -240,7 +240,7 @@
     "animation_type": "crawl",
     "svg_id": "octopus",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Octopus2.jpg/400px-Octopus2.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Octopus2.jpg/500px-Octopus2.jpg",
     "photo_credit": "Wikipedia: Common octopus"
   },
   {
@@ -277,7 +277,7 @@
     "animation_type": "crawl",
     "svg_id": "starfish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Asterias_rubens.jpg/400px-Asterias_rubens.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Asterias_rubens.jpg/500px-Asterias_rubens.jpg",
     "photo_credit": "Wikipedia: Common starfish"
   },
   {
@@ -314,7 +314,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "shrimp",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/CSIRO_ScienceImage_2992_The_Giant_Tiger_Prawn.jpg/400px-CSIRO_ScienceImage_2992_The_Giant_Tiger_Prawn.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/CSIRO_ScienceImage_2992_The_Giant_Tiger_Prawn.jpg/500px-CSIRO_ScienceImage_2992_The_Giant_Tiger_Prawn.jpg",
     "photo_credit": "Wikipedia: Penaeus monodon"
   },
   {
@@ -348,7 +348,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "pufferfish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Fugu_in_Tank.jpg/400px-Fugu_in_Tank.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Fugu_in_Tank.jpg/500px-Fugu_in_Tank.jpg",
     "photo_credit": "Wikipedia: Takifugu rubripes"
   },
   {
@@ -411,7 +411,7 @@
     "animation_type": "crawl",
     "svg_id": "crab",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Chionoecetes_opilio_Kanikkokan.jpg/400px-Chionoecetes_opilio_Kanikkokan.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Chionoecetes_opilio_Kanikkokan.jpg/500px-Chionoecetes_opilio_Kanikkokan.jpg",
     "photo_credit": "Wikipedia: Chionoecetes opilio"
   },
   {
@@ -443,7 +443,7 @@
     "animation_type": "jet",
     "svg_id": "squid",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Todarodes_pacificus_ruler.jpg/400px-Todarodes_pacificus_ruler.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Todarodes_pacificus_ruler.jpg/500px-Todarodes_pacificus_ruler.jpg",
     "photo_credit": "Wikipedia: Japanese flying squid"
   },
   {
@@ -474,7 +474,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Dog_Salmon_Breeding_Male.jpg/400px-Dog_Salmon_Breeding_Male.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Dog_Salmon_Breeding_Male.jpg/500px-Dog_Salmon_Breeding_Male.jpg",
     "photo_credit": "Wikipedia: Chum salmon"
   },
   {
@@ -507,7 +507,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Pagrus_major_Red_seabream_ja01.jpg/400px-Pagrus_major_Red_seabream_ja01.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Pagrus_major_Red_seabream_ja01.jpg/500px-Pagrus_major_Red_seabream_ja01.jpg",
     "photo_credit": "Wikipedia: Pagrus major"
   },
   {
@@ -540,7 +540,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Engraulis_japonicus_01.JPG/400px-Engraulis_japonicus_01.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Engraulis_japonicus_01.JPG/500px-Engraulis_japonicus_01.JPG",
     "photo_credit": "Wikipedia: Japanese anchovy"
   },
   {
@@ -574,7 +574,7 @@
     "animation_type": "crawl",
     "svg_id": "shell",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/LivingAbalone.JPG/400px-LivingAbalone.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/LivingAbalone.JPG/500px-LivingAbalone.JPG",
     "photo_credit": "Wikipedia: Abalone"
   },
   {
@@ -608,7 +608,7 @@
     "animation_type": "swim_glide",
     "svg_id": "manta_ray",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Paralichthys-olivaceus-Federal-Way-3583.jpg/400px-Paralichthys-olivaceus-Federal-Way-3583.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Paralichthys-olivaceus-Federal-Way-3583.jpg/500px-Paralichthys-olivaceus-Federal-Way-3583.jpg",
     "photo_credit": "Wikipedia: Olive flounder"
   },
   {
@@ -641,7 +641,7 @@
     "animation_type": "float",
     "svg_id": "seahorse",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Hal_-_Hippocampus_kuda_-_4.jpg/400px-Hal_-_Hippocampus_kuda_-_4.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Hal_-_Hippocampus_kuda_-_4.jpg/500px-Hal_-_Hippocampus_kuda_-_4.jpg",
     "photo_credit": "Wikipedia: Hippocampus kuda"
   },
   {
@@ -674,7 +674,7 @@
     "animation_type": "crawl",
     "svg_id": "crab",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Portunus_trituberculatus.jpg/400px-Portunus_trituberculatus.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Portunus_trituberculatus.jpg/500px-Portunus_trituberculatus.jpg",
     "photo_credit": "Wikipedia: Portunus trituberculatus"
   },
   {
@@ -705,7 +705,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Larimichthys_polyactis.jpg/400px-Larimichthys_polyactis.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Larimichthys_polyactis.jpg/500px-Larimichthys_polyactis.jpg",
     "photo_credit": "Wikipedia: Larimichthys polyactis"
   },
   {
@@ -738,7 +738,7 @@
     "animation_type": "crawl",
     "svg_id": "eel",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Arenicola_marina_2010.JPG/400px-Arenicola_marina_2010.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Arenicola_marina_2010.JPG/500px-Arenicola_marina_2010.JPG",
     "photo_credit": "Wikipedia: Blow lugworm"
   },
   {
@@ -772,7 +772,7 @@
     "animation_type": "crawl",
     "svg_id": "shell",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Turbo_chinensis_01.JPG/400px-Turbo_chinensis_01.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Turbo_chinensis_01.JPG/500px-Turbo_chinensis_01.JPG",
     "photo_credit": "Wikipedia: Turbo cornutus"
   },
   {
@@ -806,7 +806,7 @@
     "animation_type": "swim_glide",
     "svg_id": "manta_ray",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Manta_birostris-Thailand4.jpg/400px-Manta_birostris-Thailand4.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Manta_birostris-Thailand4.jpg/500px-Manta_birostris-Thailand4.jpg",
     "photo_credit": "Wikipedia: Giant oceanic manta ray"
   },
   {
@@ -841,7 +841,7 @@
     "animation_type": "float",
     "svg_id": "coral",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Hertshoon.jpg/400px-Hertshoon.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Hertshoon.jpg/500px-Hertshoon.jpg",
     "photo_credit": "Wikipedia: Staghorn coral"
   },
   {
@@ -875,7 +875,7 @@
     "animation_type": "crawl",
     "svg_id": "sea_cucumber",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Apostichopus_japonicus.jpg/400px-Apostichopus_japonicus.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Apostichopus_japonicus.jpg/500px-Apostichopus_japonicus.jpg",
     "photo_credit": "Wikipedia: Apostichopus japonicus"
   },
   {
@@ -909,7 +909,7 @@
     "animation_type": "crawl",
     "svg_id": "sea_urchin",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Tripneustes_ventricosus_%28West_Indian_Sea_Egg-top%29_and_Echinometra_viridis_%28Reef_Urchin_-_bottom%29.jpg/400px-Tripneustes_ventricosus_%28West_Indian_Sea_Egg-top%29_and_Echinometra_viridis_%28Reef_Urchin_-_bottom%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Tripneustes_ventricosus_%28West_Indian_Sea_Egg-top%29_and_Echinometra_viridis_%28Reef_Urchin_-_bottom%29.jpg/500px-Tripneustes_ventricosus_%28West_Indian_Sea_Egg-top%29_and_Echinometra_viridis_%28Reef_Urchin_-_bottom%29.jpg",
     "photo_credit": "Wikipedia: Sea urchin"
   },
   {
@@ -946,7 +946,7 @@
     "animation_type": "crawl",
     "svg_id": "shell",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Meretrix_lusoria.jpg/400px-Meretrix_lusoria.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Meretrix_lusoria.jpg/500px-Meretrix_lusoria.jpg",
     "photo_credit": "Wikipedia: Meretrix lusoria"
   },
   {
@@ -980,7 +980,7 @@
     "animation_type": "float",
     "svg_id": "jellyfish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Sea_anemone_in_tidepools.jpg/400px-Sea_anemone_in_tidepools.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Sea_anemone_in_tidepools.jpg/500px-Sea_anemone_in_tidepools.jpg",
     "photo_credit": "Wikipedia: Starburst anemone"
   },
   {
@@ -1013,7 +1013,7 @@
     "animation_type": "crawl",
     "svg_id": "shrimp",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Nur01521_-_Flickr_-_NOAA_Photo_Library.jpg/400px-Nur01521_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Nur01521_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Nur01521_-_Flickr_-_NOAA_Photo_Library.jpg",
     "photo_credit": "Wikipedia: American lobster"
   },
   {
@@ -1047,7 +1047,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Xiphias_gladius_Linnaeus%2C_1758_2599925021.jpg/400px-Xiphias_gladius_Linnaeus%2C_1758_2599925021.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Xiphias_gladius_Linnaeus%2C_1758_2599925021.jpg/500px-Xiphias_gladius_Linnaeus%2C_1758_2599925021.jpg",
     "photo_credit": "Wikipedia: Swordfish"
   },
   {
@@ -1080,7 +1080,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Exvol_u0.gif/400px-Exvol_u0.gif",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Exvol_u0.gif/500px-Exvol_u0.gif",
     "photo_credit": "Wikipedia: Exocoetus volitans"
   },
   {
@@ -1116,7 +1116,7 @@
     "animation_type": "swim_glide",
     "svg_id": "whale",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/400px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
     "photo_credit": "Wikipedia: Blue whale"
   },
   {
@@ -1149,7 +1149,7 @@
     "animation_type": "swim_glide",
     "svg_id": "seal",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg/400px-Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg/500px-Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg",
     "photo_credit": "Wikipedia: Sea otter"
   },
   {
@@ -1182,7 +1182,7 @@
     "animation_type": "jet",
     "svg_id": "shell",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nautilus_pompilius_%28detail%29.jpg/400px-Nautilus_pompilius_%28detail%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nautilus_pompilius_%28detail%29.jpg/500px-Nautilus_pompilius_%28detail%29.jpg",
     "photo_credit": "Wikipedia: Chambered nautilus"
   },
   {
@@ -1214,7 +1214,7 @@
     "animation_type": "swim_glide",
     "svg_id": "seal",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/California_Sea_Lion%2C_Monterey%2C_California%2C_United_States_imported_from_iNaturalist_photo_203598492.jpg/400px-California_Sea_Lion%2C_Monterey%2C_California%2C_United_States_imported_from_iNaturalist_photo_203598492.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/California_Sea_Lion%2C_Monterey%2C_California%2C_United_States_imported_from_iNaturalist_photo_203598492.jpg/500px-California_Sea_Lion%2C_Monterey%2C_California%2C_United_States_imported_from_iNaturalist_photo_203598492.jpg",
     "photo_credit": "Wikipedia: California sea lion"
   },
   {
@@ -1248,7 +1248,7 @@
     "animation_type": "swim_glide",
     "svg_id": "whale_shark",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Great_hammerhead2.jpg/400px-Great_hammerhead2.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Great_hammerhead2.jpg/500px-Great_hammerhead2.jpg",
     "photo_credit": "Wikipedia: Great hammerhead"
   },
   {
@@ -1281,7 +1281,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Emperor_Angelfish%2C_Western_form_-_Pomacanthus_imperator_1.jpg/400px-Emperor_Angelfish%2C_Western_form_-_Pomacanthus_imperator_1.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Emperor_Angelfish%2C_Western_form_-_Pomacanthus_imperator_1.jpg/500px-Emperor_Angelfish%2C_Western_form_-_Pomacanthus_imperator_1.jpg",
     "photo_credit": "Wikipedia: Emperor angelfish"
   },
   {
@@ -1316,7 +1316,7 @@
     "animation_type": "swim_glide",
     "svg_id": "whale",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/400px-Killerwhales_jumping.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/500px-Killerwhales_jumping.jpg",
     "photo_credit": "Wikipedia: Orca"
   },
   {
@@ -1349,7 +1349,7 @@
     "animation_type": "crawl",
     "svg_id": "shell",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Chromagn_2-1.jpg/400px-Chromagn_2-1.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Chromagn_2-1.jpg/500px-Chromagn_2-1.jpg",
     "photo_credit": "Wikipedia: Chromodoris magnifica"
   },
   {
@@ -1383,7 +1383,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Scarus_frenatus_by_Ewa_Barska.jpg/400px-Scarus_frenatus_by_Ewa_Barska.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Scarus_frenatus_by_Ewa_Barska.jpg/500px-Scarus_frenatus_by_Ewa_Barska.jpg",
     "photo_credit": "Wikipedia: Parrotfish"
   },
   {
@@ -1416,7 +1416,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Bep_chaetodon_auriga_pemba.jpg/400px-Bep_chaetodon_auriga_pemba.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Bep_chaetodon_auriga_pemba.jpg/500px-Bep_chaetodon_auriga_pemba.jpg",
     "photo_credit": "Wikipedia: Threadfin butterflyfish"
   },
   {
@@ -1450,7 +1450,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "pufferfish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Picasso.triggerfish.arp.jpg/400px-Picasso.triggerfish.arp.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Picasso.triggerfish.arp.jpg/500px-Picasso.triggerfish.arp.jpg",
     "photo_credit": "Wikipedia: Triggerfish"
   },
   {
@@ -1483,7 +1483,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Acanthurus_olivaceus_1.jpg/400px-Acanthurus_olivaceus_1.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Acanthurus_olivaceus_1.jpg/500px-Acanthurus_olivaceus_1.jpg",
     "photo_credit": "Wikipedia: Acanthurus olivaceus"
   },
   {
@@ -1518,7 +1518,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Vieille_coquette_%28Labrus_mixtus%29_%28Ifremer_00563-67488_-_23544%29_%28cropped_2%29.jpg/400px-Vieille_coquette_%28Labrus_mixtus%29_%28Ifremer_00563-67488_-_23544%29_%28cropped_2%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Vieille_coquette_%28Labrus_mixtus%29_%28Ifremer_00563-67488_-_23544%29_%28cropped_2%29.jpg/500px-Vieille_coquette_%28Labrus_mixtus%29_%28Ifremer_00563-67488_-_23544%29_%28cropped_2%29.jpg",
     "photo_credit": "Wikipedia: Wrasse"
   },
   {
@@ -1552,7 +1552,7 @@
     "animation_type": "swim_glide",
     "svg_id": "pufferfish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Kelp_bass_with_streak_cleaner_wrasse.jpg/400px-Kelp_bass_with_streak_cleaner_wrasse.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Kelp_bass_with_streak_cleaner_wrasse.jpg/500px-Kelp_bass_with_streak_cleaner_wrasse.jpg",
     "photo_credit": "Wikipedia: Epinephelus bruneus"
   },
   {
@@ -1586,7 +1586,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bluefin-big.jpg/400px-Bluefin-big.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bluefin-big.jpg/500px-Bluefin-big.jpg",
     "photo_credit": "Wikipedia: Atlantic bluefin tuna"
   },
   {
@@ -1652,7 +1652,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Barracuda_laban.jpg/400px-Barracuda_laban.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Barracuda_laban.jpg/500px-Barracuda_laban.jpg",
     "photo_credit": "Wikipedia: Great barracuda"
   },
   {
@@ -1687,7 +1687,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "eel",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Utsubo.jpg/400px-Utsubo.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Utsubo.jpg/500px-Utsubo.jpg",
     "photo_credit": "Wikipedia: Kidako moray"
   },
   {
@@ -1720,7 +1720,7 @@
     "animation_type": "swim_glide",
     "svg_id": "manta_ray",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Japan_stingrays.jpg/400px-Japan_stingrays.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Japan_stingrays.jpg/500px-Japan_stingrays.jpg",
     "photo_credit": "Wikipedia: Red stingray"
   },
   {
@@ -1754,7 +1754,7 @@
     "animation_type": "swim_glide",
     "svg_id": "manta_ray",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Eagle_Ray_Turks_and_Caicos_Dec_15_2006.JPG/400px-Eagle_Ray_Turks_and_Caicos_Dec_15_2006.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Eagle_Ray_Turks_and_Caicos_Dec_15_2006.JPG/500px-Eagle_Ray_Turks_and_Caicos_Dec_15_2006.JPG",
     "photo_credit": "Wikipedia: Spotted eagle ray"
   },
   {
@@ -1789,7 +1789,7 @@
     "animation_type": "crawl",
     "svg_id": "crab",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Calliactis_and_Dardanus_001.JPG/400px-Calliactis_and_Dardanus_001.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Calliactis_and_Dardanus_001.JPG/500px-Calliactis_and_Dardanus_001.JPG",
     "photo_credit": "Wikipedia: Hermit crab"
   },
   {
@@ -1820,7 +1820,7 @@
     "animation_type": "crawl",
     "svg_id": "crab",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Tachypleus_tridentatus.jpg/400px-Tachypleus_tridentatus.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Tachypleus_tridentatus.jpg/500px-Tachypleus_tridentatus.jpg",
     "photo_credit": "Wikipedia: Tachypleus tridentatus"
   },
   {
@@ -1853,7 +1853,7 @@
     "animation_type": "float",
     "svg_id": "jellyfish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Portuguese_Man-O-War_%28Physalia_physalis%29.jpg/400px-Portuguese_Man-O-War_%28Physalia_physalis%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Portuguese_Man-O-War_%28Physalia_physalis%29.jpg/500px-Portuguese_Man-O-War_%28Physalia_physalis%29.jpg",
     "photo_credit": "Wikipedia: Portuguese man o' war"
   },
   {
@@ -1884,7 +1884,7 @@
     "animation_type": "pulse",
     "svg_id": "jellyfish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Avispa_marina_cropped.png/400px-Avispa_marina_cropped.png",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Avispa_marina_cropped.png/500px-Avispa_marina_cropped.png",
     "photo_credit": "Wikipedia: Chironex fleckeri"
   },
   {
@@ -1918,7 +1918,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Remora_Belize_Reef.jpg/400px-Remora_Belize_Reef.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Remora_Belize_Reef.jpg/500px-Remora_Belize_Reef.jpg",
     "photo_credit": "Wikipedia: Live sharksucker"
   },
   {
@@ -1952,7 +1952,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pilot_fish%2C_India.jpg/400px-Pilot_fish%2C_India.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pilot_fish%2C_India.jpg/500px-Pilot_fish%2C_India.jpg",
     "photo_credit": "Wikipedia: Pilot fish"
   },
   {
@@ -1985,7 +1985,7 @@
     "animation_type": "crawl",
     "svg_id": "shell",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Researcher_holding_juvenile_queen_conch.jpg/400px-Researcher_holding_juvenile_queen_conch.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Researcher_holding_juvenile_queen_conch.jpg/500px-Researcher_holding_juvenile_queen_conch.jpg",
     "photo_credit": "Wikipedia: Aliger gigas"
   },
   {
@@ -2018,7 +2018,7 @@
     "animation_type": "crawl",
     "svg_id": "shell",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cypraea_tigris_%28Tiger_cowrie%29.jpg/400px-Cypraea_tigris_%28Tiger_cowrie%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cypraea_tigris_%28Tiger_cowrie%29.jpg/500px-Cypraea_tigris_%28Tiger_cowrie%29.jpg",
     "photo_credit": "Wikipedia: Cypraea tigris"
   },
   {
@@ -2052,7 +2052,7 @@
     "animation_type": "crawl",
     "svg_id": "shell",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Berghia_coerulescens_%28Laurillard%2C_1830%29.jpg/400px-Berghia_coerulescens_%28Laurillard%2C_1830%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Berghia_coerulescens_%28Laurillard%2C_1830%29.jpg/500px-Berghia_coerulescens_%28Laurillard%2C_1830%29.jpg",
     "photo_credit": "Wikipedia: Nudibranch"
   },
   {
@@ -2086,7 +2086,7 @@
     "animation_type": "float",
     "svg_id": "coral",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Gorgonia_del_Pac%C3%ADfico_%28Pacifigorgia_sp.%29%2C_Los_Cabos%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-17%2C_DD_07.jpg/400px-Gorgonia_del_Pac%C3%ADfico_%28Pacifigorgia_sp.%29%2C_Los_Cabos%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-17%2C_DD_07.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Gorgonia_del_Pac%C3%ADfico_%28Pacifigorgia_sp.%29%2C_Los_Cabos%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-17%2C_DD_07.jpg/500px-Gorgonia_del_Pac%C3%ADfico_%28Pacifigorgia_sp.%29%2C_Los_Cabos%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-17%2C_DD_07.jpg",
     "photo_credit": "Wikipedia: Gorgoniidae"
   },
   {
@@ -2119,7 +2119,7 @@
     "animation_type": "float",
     "svg_id": "coral",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Brain_coral.jpg/400px-Brain_coral.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Brain_coral.jpg/500px-Brain_coral.jpg",
     "photo_credit": "Wikipedia: Diploria"
   },
   {
@@ -2154,7 +2154,7 @@
     "animation_type": "float",
     "svg_id": "coral",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Zostera_marina_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07663.JPG/400px-Zostera_marina_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07663.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Zostera_marina_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07663.JPG/500px-Zostera_marina_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07663.JPG",
     "photo_credit": "Wikipedia: Zostera marina"
   },
   {
@@ -2186,7 +2186,7 @@
     "animation_type": "swim_glide",
     "svg_id": "seal",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/400px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/500px-Manatee_with_calf.PD_-_colour_corrected.jpg",
     "photo_credit": "Wikipedia: West Indian manatee"
   },
   {
@@ -2219,7 +2219,7 @@
     "animation_type": "swim_glide",
     "svg_id": "seal",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dugong.JPG/400px-Dugong.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dugong.JPG/500px-Dugong.JPG",
     "photo_credit": "Wikipedia: Dugong"
   },
   {
@@ -2251,7 +2251,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "eel",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Hydrophis_cyanocinctus_lores.jpg/400px-Hydrophis_cyanocinctus_lores.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Hydrophis_cyanocinctus_lores.jpg/500px-Hydrophis_cyanocinctus_lores.jpg",
     "photo_credit": "Wikipedia: Hydrophis cyanocinctus"
   },
   {
@@ -2283,7 +2283,7 @@
     "animation_type": "crawl",
     "svg_id": "sea_turtle",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Amblyrhynchus_cristatus_%283838137696%29.jpg/400px-Amblyrhynchus_cristatus_%283838137696%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Amblyrhynchus_cristatus_%283838137696%29.jpg/500px-Amblyrhynchus_cristatus_%283838137696%29.jpg",
     "photo_credit": "Wikipedia: Marine iguana"
   },
   {
@@ -2317,7 +2317,7 @@
     "animation_type": "float",
     "svg_id": "pufferfish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Pterois_volitans_Manado-e_edit.jpg/400px-Pterois_volitans_Manado-e_edit.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Pterois_volitans_Manado-e_edit.jpg/500px-Pterois_volitans_Manado-e_edit.jpg",
     "photo_credit": "Wikipedia: Red lionfish"
   },
   {
@@ -2350,7 +2350,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "clownfish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Pez_payaso_tomate_%28Amphiprion_frenatus%29_en_una_an%C3%A9mona_magn%C3%ADfica_%28Heteractis_magnifica%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_208.jpg/400px-Pez_payaso_tomate_%28Amphiprion_frenatus%29_en_una_an%C3%A9mona_magn%C3%ADfica_%28Heteractis_magnifica%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_208.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Pez_payaso_tomate_%28Amphiprion_frenatus%29_en_una_an%C3%A9mona_magn%C3%ADfica_%28Heteractis_magnifica%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_208.jpg/500px-Pez_payaso_tomate_%28Amphiprion_frenatus%29_en_una_an%C3%A9mona_magn%C3%ADfica_%28Heteractis_magnifica%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_208.jpg",
     "photo_credit": "Wikipedia: Tomato clownfish"
   },
   {
@@ -2383,7 +2383,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/SuzumeDai.jpg/400px-SuzumeDai.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/SuzumeDai.jpg/500px-SuzumeDai.jpg",
     "photo_credit": "Wikipedia: Chromis notata"
   },
   {
@@ -2417,7 +2417,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Gobius_niger_%28Stefano_Guerrieri%29_1.jpg/400px-Gobius_niger_%28Stefano_Guerrieri%29_1.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Gobius_niger_%28Stefano_Guerrieri%29_1.jpg/500px-Gobius_niger_%28Stefano_Guerrieri%29_1.jpg",
     "photo_credit": "Wikipedia: Gobiidae"
   },
   {
@@ -2452,7 +2452,7 @@
     "animation_type": "crawl",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Scartella_cristata_25-09-07_DSCF1035.jpg/400px-Scartella_cristata_25-09-07_DSCF1035.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Scartella_cristata_25-09-07_DSCF1035.jpg/500px-Scartella_cristata_25-09-07_DSCF1035.jpg",
     "photo_credit": "Wikipedia: Combtooth blenny"
   },
   {
@@ -2486,7 +2486,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "pufferfish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Stephanolepis_hispida_442260436_%28cropped%29.jpg/400px-Stephanolepis_hispida_442260436_%28cropped%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Stephanolepis_hispida_442260436_%28cropped%29.jpg/500px-Stephanolepis_hispida_442260436_%28cropped%29.jpg",
     "photo_credit": "Wikipedia: Filefish"
   },
   {
@@ -2519,7 +2519,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Paletten-Doktorfisch_M%C3%BCnster.JPG/400px-Paletten-Doktorfisch_M%C3%BCnster.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Paletten-Doktorfisch_M%C3%BCnster.JPG/500px-Paletten-Doktorfisch_M%C3%BCnster.JPG",
     "photo_credit": "Wikipedia: Paracanthurus"
   },
   {
@@ -2552,7 +2552,7 @@
     "animation_type": "swim_glide",
     "svg_id": "pufferfish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Platax%2C_Mauritius.jpg/400px-Platax%2C_Mauritius.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Platax%2C_Mauritius.jpg/500px-Platax%2C_Mauritius.jpg",
     "photo_credit": "Wikipedia: Platax teira"
   },
   {
@@ -2586,7 +2586,7 @@
     "animation_type": "float",
     "svg_id": "eel",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Aulostomus_chinensis_1.jpg/400px-Aulostomus_chinensis_1.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Aulostomus_chinensis_1.jpg/500px-Aulostomus_chinensis_1.jpg",
     "photo_credit": "Wikipedia: Chinese trumpetfish"
   },
   {
@@ -2620,7 +2620,7 @@
     "animation_type": "swim_glide",
     "svg_id": "eel",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Tylosurus_crocodilus.jpg/400px-Tylosurus_crocodilus.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Tylosurus_crocodilus.jpg/500px-Tylosurus_crocodilus.jpg",
     "photo_credit": "Wikipedia: Houndfish"
   },
   {
@@ -2653,7 +2653,7 @@
     "animation_type": "swim_glide",
     "svg_id": "eel",
     "source": "국립해양생물자원관",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Hyporhamphus_sajori.jpg/400px-Hyporhamphus_sajori.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Hyporhamphus_sajori.jpg/500px-Hyporhamphus_sajori.jpg",
     "photo_credit": "Wikipedia: Hyporhamphus sajori"
   },
   {
@@ -2688,7 +2688,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Japan_fish%2C_South_American_pilchard_%28Sardinops_sagax%29_%2815579000828%29.jpg/400px-Japan_fish%2C_South_American_pilchard_%28Sardinops_sagax%29_%2815579000828%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Japan_fish%2C_South_American_pilchard_%28Sardinops_sagax%29_%2815579000828%29.jpg/500px-Japan_fish%2C_South_American_pilchard_%28Sardinops_sagax%29_%2815579000828%29.jpg",
     "photo_credit": "Wikipedia: Sardinops"
   }
 ]

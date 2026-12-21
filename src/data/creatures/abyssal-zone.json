@@ -29,7 +29,7 @@
     "animation_type": "crawl",
     "svg_id": "sea_cucumber",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Psychropotes_longicauda_NOAA.jpg/400px-Psychropotes_longicauda_NOAA.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Psychropotes_longicauda_NOAA.jpg/500px-Psychropotes_longicauda_NOAA.jpg",
     "photo_credit": "Wikipedia: Psychropotes longicauda"
   },
   {
@@ -61,7 +61,7 @@
     "animation_type": "crawl",
     "svg_id": "crab",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Macrocheira_kaempferi.jpg/400px-Macrocheira_kaempferi.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Macrocheira_kaempferi.jpg/500px-Macrocheira_kaempferi.jpg",
     "photo_credit": "Wikipedia: Japanese spider crab"
   },
   {
@@ -95,7 +95,7 @@
     "animation_type": "float",
     "svg_id": "deep_sea_jellyfish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Actiniaria.jpg/400px-Actiniaria.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Actiniaria.jpg/500px-Actiniaria.jpg",
     "photo_credit": "Wikipedia: Sea anemone"
   },
   {
@@ -129,7 +129,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Grenadier_basic_external_features.png/400px-Grenadier_basic_external_features.png",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Grenadier_basic_external_features.png/500px-Grenadier_basic_external_features.png",
     "photo_credit": "Wikipedia: Abyssal grenadier"
   },
   {
@@ -163,7 +163,7 @@
     "animation_type": "crawl",
     "svg_id": "sea_cucumber",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Scotoplanes_globosa1.jpg/400px-Scotoplanes_globosa1.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Scotoplanes_globosa1.jpg/500px-Scotoplanes_globosa1.jpg",
     "photo_credit": "Wikipedia: Scotoplanes"
   },
   {
@@ -195,7 +195,7 @@
     "animation_type": "float",
     "svg_id": "octopus",
     "source": "MBARI",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Graneledone_boreopacifica_2.jpg/400px-Graneledone_boreopacifica_2.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Graneledone_boreopacifica_2.jpg/500px-Graneledone_boreopacifica_2.jpg",
     "photo_credit": "Wikipedia: Graneledone boreopacifica"
   },
   {
@@ -261,7 +261,7 @@
     "animation_type": "crawl",
     "svg_id": "crab",
     "source": "MBARI",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Yeti_crab.jpg/400px-Yeti_crab.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Yeti_crab.jpg/500px-Yeti_crab.jpg",
     "photo_credit": "Wikipedia: Kiwa hirsuta"
   },
   {
@@ -293,7 +293,7 @@
     "animation_type": "crawl",
     "svg_id": "shell",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Chrysomallon_squamiferum_9.png/400px-Chrysomallon_squamiferum_9.png",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Chrysomallon_squamiferum_9.png/500px-Chrysomallon_squamiferum_9.png",
     "photo_credit": "Wikipedia: Scaly-foot gastropod"
   },
   {
@@ -325,7 +325,7 @@
     "animation_type": "float",
     "svg_id": "eel",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Alvinella_pompejana01.jpg/400px-Alvinella_pompejana01.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Alvinella_pompejana01.jpg/500px-Alvinella_pompejana01.jpg",
     "photo_credit": "Wikipedia: Alvinella pompejana"
   },
   {
@@ -359,7 +359,7 @@
     "animation_type": "swim_glide",
     "svg_id": "eel",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Spectrunculus_grandis.jpg/400px-Spectrunculus_grandis.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Spectrunculus_grandis.jpg/500px-Spectrunculus_grandis.jpg",
     "photo_credit": "Wikipedia: Cusk-eel"
   },
   {
@@ -391,7 +391,7 @@
     "animation_type": "float",
     "svg_id": "eel",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Campagne_HOT_-_Vers_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00530-64223_-_52381%29.jpg/400px-Campagne_HOT_-_Vers_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00530-64223_-_52381%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Campagne_HOT_-_Vers_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00530-64223_-_52381%29.jpg/500px-Campagne_HOT_-_Vers_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00530-64223_-_52381%29.jpg",
     "photo_credit": "Wikipedia: Riftia"
   },
   {
@@ -424,7 +424,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/CoryphaenoidesLeptolepis.jpg/400px-CoryphaenoidesLeptolepis.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/CoryphaenoidesLeptolepis.jpg/500px-CoryphaenoidesLeptolepis.jpg",
     "photo_credit": "Wikipedia: Grenadiers (fish)"
   },
   {
@@ -460,7 +460,7 @@
     "animation_type": "pulse",
     "svg_id": "deep_sea_jellyfish",
     "source": "MBARI",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Atolla_wyvillei_%28Operation_Deep_Scope_2004%29.jpg/400px-Atolla_wyvillei_%28Operation_Deep_Scope_2004%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Atolla_wyvillei_%28Operation_Deep_Scope_2004%29.jpg/500px-Atolla_wyvillei_%28Operation_Deep_Scope_2004%29.jpg",
     "photo_credit": "Wikipedia: Atolla jellyfish"
   },
   {
@@ -492,7 +492,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "shrimp",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Rimicaris_exoculata_%28MNHN-IU-2014-22822%29.jpeg/400px-Rimicaris_exoculata_%28MNHN-IU-2014-22822%29.jpeg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Rimicaris_exoculata_%28MNHN-IU-2014-22822%29.jpeg/500px-Rimicaris_exoculata_%28MNHN-IU-2014-22822%29.jpeg",
     "photo_credit": "Wikipedia: Rimicaris exoculata"
   },
   {
@@ -525,7 +525,7 @@
     "animation_type": "swim_glide",
     "svg_id": "anglerfish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Photostomias.jpg/400px-Photostomias.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Photostomias.jpg/500px-Photostomias.jpg",
     "photo_credit": "Wikipedia: Stomiidae"
   },
   {
@@ -592,7 +592,7 @@
     "animation_type": "swim_glide",
     "svg_id": "eel",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nemichthys_scolopaceus_SI.jpg/400px-Nemichthys_scolopaceus_SI.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nemichthys_scolopaceus_SI.jpg/500px-Nemichthys_scolopaceus_SI.jpg",
     "photo_credit": "Wikipedia: Slender snipe eel"
   },
   {
@@ -624,7 +624,7 @@
     "animation_type": "float",
     "svg_id": "octopus",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Vulcanoctopus_hydrothermalis.jpg/400px-Vulcanoctopus_hydrothermalis.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Vulcanoctopus_hydrothermalis.jpg/500px-Vulcanoctopus_hydrothermalis.jpg",
     "photo_credit": "Wikipedia: Vulcanoctopus"
   },
   {
@@ -657,7 +657,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "crab",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gammarus_roeselii.jpg/400px-Gammarus_roeselii.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gammarus_roeselii.jpg/500px-Gammarus_roeselii.jpg",
     "photo_credit": "Wikipedia: Amphipoda"
   },
   {
@@ -758,7 +758,7 @@
     "animation_type": "float",
     "svg_id": "sea_cucumber",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Carnivorous_sponge_diversity.png/400px-Carnivorous_sponge_diversity.png",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Carnivorous_sponge_diversity.png/500px-Carnivorous_sponge_diversity.png",
     "photo_credit": "Wikipedia: Cladorhizidae"
   },
   {
@@ -824,7 +824,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "MBARI",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Pseudoliparis_amblystomopsis_2.jpg/400px-Pseudoliparis_amblystomopsis_2.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Pseudoliparis_amblystomopsis_2.jpg/500px-Pseudoliparis_amblystomopsis_2.jpg",
     "photo_credit": "Wikipedia: Pseudoliparis amblystomopsis"
   }
 ]

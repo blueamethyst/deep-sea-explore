@@ -28,7 +28,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Pseudoliparis_amblystomopsis_2.jpg/400px-Pseudoliparis_amblystomopsis_2.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Pseudoliparis_amblystomopsis_2.jpg/500px-Pseudoliparis_amblystomopsis_2.jpg",
     "photo_credit": "Wikipedia: Pseudoliparis amblystomopsis"
   },
   {
@@ -60,7 +60,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "crab",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gammarus_roeselii.jpg/400px-Gammarus_roeselii.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gammarus_roeselii.jpg/500px-Gammarus_roeselii.jpg",
     "photo_credit": "Wikipedia: Amphipoda"
   },
   {
@@ -92,7 +92,7 @@
     "animation_type": "crawl",
     "svg_id": "sea_cucumber",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Holothuroidea_orders_collage.png/400px-Holothuroidea_orders_collage.png",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Holothuroidea_orders_collage.png/500px-Holothuroidea_orders_collage.png",
     "photo_credit": "Wikipedia: Sea cucumber"
   },
   {
@@ -124,7 +124,7 @@
     "animation_type": "crawl",
     "svg_id": "eel",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Libr0409.jpg/400px-Libr0409.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Libr0409.jpg/500px-Libr0409.jpg",
     "photo_credit": "Wikipedia: Polychaete"
   },
   {
@@ -157,7 +157,7 @@
     "animation_type": "float",
     "svg_id": "deep_sea_jellyfish",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Actiniaria.jpg/400px-Actiniaria.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Actiniaria.jpg/500px-Actiniaria.jpg",
     "photo_credit": "Wikipedia: Sea anemone"
   },
   {
@@ -190,7 +190,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "crab",
     "source": "WoRMS",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Alicella_gigantea_Japan_Trench_2022.jpg/400px-Alicella_gigantea_Japan_Trench_2022.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Alicella_gigantea_Japan_Trench_2022.jpg/500px-Alicella_gigantea_Japan_Trench_2022.jpg",
     "photo_credit": "Wikipedia: Alicella"
   },
   {
@@ -222,7 +222,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Pseudoliparis_amblystomopsis_2.jpg/400px-Pseudoliparis_amblystomopsis_2.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Pseudoliparis_amblystomopsis_2.jpg/500px-Pseudoliparis_amblystomopsis_2.jpg",
     "photo_credit": "Wikipedia: Pseudoliparis amblystomopsis"
   },
   {
@@ -255,7 +255,7 @@
     "animation_type": "float",
     "svg_id": "sea_urchin",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Syringammina_Fragilissima.jpg/400px-Syringammina_Fragilissima.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Syringammina_Fragilissima.jpg/500px-Syringammina_Fragilissima.jpg",
     "photo_credit": "Wikipedia: Syringammina"
   },
   {
@@ -287,7 +287,7 @@
     "animation_type": "swim_glide",
     "svg_id": "generic_fish",
     "source": "FishBase",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Gadiformes025.jpg/400px-Gadiformes025.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Gadiformes025.jpg/500px-Gadiformes025.jpg",
     "photo_credit": "Wikipedia: Coryphaenoides yaquinae"
   },
   {
@@ -319,7 +319,7 @@
     "animation_type": "swim_wiggle",
     "svg_id": "generic_fish",
     "source": "NOAA",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Psbel_u2_creative_commons_license.jpg/400px-Psbel_u2_creative_commons_license.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Psbel_u2_creative_commons_license.jpg/500px-Psbel_u2_creative_commons_license.jpg",
     "photo_credit": "Wikipedia: Pseudoliparis belyaevi"
   }
 ]

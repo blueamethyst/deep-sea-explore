@@ -19,7 +19,7 @@
     "animation_type": "climb",
     "svg_id": "sloth",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bradypus.jpg/400px-Bradypus.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bradypus.jpg/500px-Bradypus.jpg",
     "photo_credit": "Wikipedia: Three-toed Sloth"
   },
   {
@@ -42,7 +42,7 @@
     "animation_type": "walk",
     "svg_id": "armadillo",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Nine-banded_Armadillo_%28Dasypus_novemcinctus%29_%2837649606094%29.jpg/400px-Nine-banded_Armadillo_%28Dasypus_novemcinctus%29_%2837649606094%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Nine-banded_Armadillo_%28Dasypus_novemcinctus%29_%2837649606094%29.jpg/500px-Nine-banded_Armadillo_%28Dasypus_novemcinctus%29_%2837649606094%29.jpg",
     "photo_credit": "Wikipedia: Nine-banded Armadillo"
   },
   {
@@ -65,7 +65,7 @@
     "animation_type": "walk",
     "svg_id": "anteater",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Myresluger2.jpg/400px-Myresluger2.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Myresluger2.jpg/500px-Myresluger2.jpg",
     "photo_credit": "Wikipedia: Giant Anteater"
   },
   {
@@ -88,7 +88,7 @@
     "animation_type": "crawl",
     "svg_id": "leaf_cutter_ant",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Atta_cephalotes-pjt.jpg/400px-Atta_cephalotes-pjt.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Atta_cephalotes-pjt.jpg/500px-Atta_cephalotes-pjt.jpg",
     "photo_credit": "Wikipedia: Leaf-cutter Ant"
   },
   {
@@ -111,7 +111,7 @@
     "animation_type": "crawl",
     "svg_id": "chameleon",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg/400px-Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg/500px-Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg",
     "photo_credit": "Wikipedia: Panther Chameleon"
   },
   {
@@ -134,7 +134,7 @@
     "animation_type": "climb",
     "svg_id": "red_panda",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Potos_flavus_%288973438737%29.jpg/400px-Potos_flavus_%288973438737%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Potos_flavus_%288973438737%29.jpg/500px-Potos_flavus_%288973438737%29.jpg",
     "photo_credit": "Wikipedia: Kinkajou"
   },
   {
@@ -157,7 +157,7 @@
     "animation_type": "walk",
     "svg_id": "capybara",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Agouti_Tulum_Take_2.jpg/400px-Agouti_Tulum_Take_2.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Agouti_Tulum_Take_2.jpg/500px-Agouti_Tulum_Take_2.jpg",
     "photo_credit": "Wikipedia: Agouti"
   },
   {
@@ -180,7 +180,7 @@
     "animation_type": "hop",
     "svg_id": "capybara",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/American_pika_%28ochotona_princeps%29_with_a_mouthful_of_flowers.jpg/400px-American_pika_%28ochotona_princeps%29_with_a_mouthful_of_flowers.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/American_pika_%28ochotona_princeps%29_with_a_mouthful_of_flowers.jpg/500px-American_pika_%28ochotona_princeps%29_with_a_mouthful_of_flowers.jpg",
     "photo_credit": "Wikipedia: Pika"
   },
   {
@@ -203,7 +203,7 @@
     "animation_type": "walk",
     "svg_id": "red_panda",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/400px-016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/500px-016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
     "photo_credit": "Wikipedia: Baby Ocelot"
   },
   {
@@ -226,7 +226,7 @@
     "animation_type": "walk",
     "svg_id": "capybara",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/South_American_tapir_%28Tapirus_terrestris%29.JPG/400px-South_American_tapir_%28Tapirus_terrestris%29.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/South_American_tapir_%28Tapirus_terrestris%29.JPG/500px-South_American_tapir_%28Tapirus_terrestris%29.JPG",
     "photo_credit": "Wikipedia: South American Tapir"
   },
   {
@@ -249,7 +249,7 @@
     "animation_type": "walk",
     "svg_id": "red_panda",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Nasenbaer_Nasua_nasua_Zoo_Augsburg-04.jpg/400px-Nasenbaer_Nasua_nasua_Zoo_Augsburg-04.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Nasenbaer_Nasua_nasua_Zoo_Augsburg-04.jpg/500px-Nasenbaer_Nasua_nasua_Zoo_Augsburg-04.jpg",
     "photo_credit": "Wikipedia: South American Coati"
   },
   {
@@ -272,7 +272,7 @@
     "animation_type": "walk",
     "svg_id": "capybara",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Hydrochoeris_hydrochaeris_in_Brazil_in_Petr%C3%B3polis%2C_Rio_de_Janeiro%2C_Brazil_09.jpg/400px-Hydrochoeris_hydrochaeris_in_Brazil_in_Petr%C3%B3polis%2C_Rio_de_Janeiro%2C_Brazil_09.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Hydrochoeris_hydrochaeris_in_Brazil_in_Petr%C3%B3polis%2C_Rio_de_Janeiro%2C_Brazil_09.jpg/500px-Hydrochoeris_hydrochaeris_in_Brazil_in_Petr%C3%B3polis%2C_Rio_de_Janeiro%2C_Brazil_09.jpg",
     "photo_credit": "Wikipedia: Baby Capybara"
   },
   {
@@ -295,7 +295,7 @@
     "animation_type": "crawl",
     "svg_id": "leaf_cutter_ant",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/LeafCurlingSpider01.jpg/400px-LeafCurlingSpider01.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/LeafCurlingSpider01.jpg/500px-LeafCurlingSpider01.jpg",
     "photo_credit": "Wikipedia: Leaf Curling Spider"
   },
   {
@@ -318,7 +318,7 @@
     "animation_type": "crawl",
     "svg_id": "tree_snail",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Snail_in_Ubud%2C_Bali%2C_2010_%281%29.jpg/400px-Snail_in_Ubud%2C_Bali%2C_2010_%281%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Snail_in_Ubud%2C_Bali%2C_2010_%281%29.jpg/500px-Snail_in_Ubud%2C_Bali%2C_2010_%281%29.jpg",
     "photo_credit": "Wikipedia: Giant African Land Snail"
   },
   {
@@ -341,7 +341,7 @@
     "animation_type": "fly",
     "svg_id": "firefly",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Photuris_lucicrescens.jpg/400px-Photuris_lucicrescens.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Photuris_lucicrescens.jpg/500px-Photuris_lucicrescens.jpg",
     "photo_credit": "Wikipedia: Firefly"
   },
   {
@@ -364,7 +364,7 @@
     "animation_type": "crawl",
     "svg_id": "leaf_cutter_ant",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Triplax_russica.jpg/400px-Triplax_russica.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Triplax_russica.jpg/500px-Triplax_russica.jpg",
     "photo_credit": "Wikipedia: Pleasing Fungus Beetle"
   },
   {
@@ -387,7 +387,7 @@
     "animation_type": "crawl",
     "svg_id": "leaf_cutter_ant",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Dynastes_hercules_ecuatorianus_MHNT.jpg/400px-Dynastes_hercules_ecuatorianus_MHNT.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Dynastes_hercules_ecuatorianus_MHNT.jpg/500px-Dynastes_hercules_ecuatorianus_MHNT.jpg",
     "photo_credit": "Wikipedia: Hercules Beetle"
   },
   {
@@ -410,7 +410,7 @@
     "animation_type": "crawl",
     "svg_id": "leaf_cutter_ant",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Golden_stag_beetle.jpg/400px-Golden_stag_beetle.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Golden_stag_beetle.jpg/500px-Golden_stag_beetle.jpg",
     "photo_credit": "Wikipedia: Stag Beetle"
   },
   {
@@ -433,7 +433,7 @@
     "animation_type": "crawl",
     "svg_id": "leaf_cutter_ant",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Millipede_collage.jpg/400px-Millipede_collage.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Millipede_collage.jpg/500px-Millipede_collage.jpg",
     "photo_credit": "Wikipedia: Millipede"
   },
   {
@@ -456,7 +456,7 @@
     "animation_type": "crawl",
     "svg_id": "leaf_cutter_ant",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Paraponera_clavata.jpg/400px-Paraponera_clavata.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Paraponera_clavata.jpg/500px-Paraponera_clavata.jpg",
     "photo_credit": "Wikipedia: Bullet Ant"
   },
   {
@@ -479,7 +479,7 @@
     "animation_type": "fly",
     "svg_id": "morpho_butterfly",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Attacus_atlas_qtl3.jpg/400px-Attacus_atlas_qtl3.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Attacus_atlas_qtl3.jpg/500px-Attacus_atlas_qtl3.jpg",
     "photo_credit": "Wikipedia: Atlas Moth"
   },
   {
@@ -502,7 +502,7 @@
     "animation_type": "crawl",
     "svg_id": "leaf_cutter_ant",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Megascolides_australis_by_Bartholomew.png/400px-Megascolides_australis_by_Bartholomew.png",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Megascolides_australis_by_Bartholomew.png/500px-Megascolides_australis_by_Bartholomew.png",
     "photo_credit": "Wikipedia: Giant Earthworm"
   },
   {
@@ -525,7 +525,7 @@
     "animation_type": "hop",
     "svg_id": "tree_frog",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Canetoadmale.jpg/400px-Canetoadmale.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Canetoadmale.jpg/500px-Canetoadmale.jpg",
     "photo_credit": "Wikipedia: Cane Toad"
   },
   {
@@ -548,7 +548,7 @@
     "animation_type": "crawl",
     "svg_id": "chameleon",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Salamandra_salamandra_MHNT_1.jpg/400px-Salamandra_salamandra_MHNT_1.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Salamandra_salamandra_MHNT_1.jpg/500px-Salamandra_salamandra_MHNT_1.jpg",
     "photo_credit": "Wikipedia: Fire Salamander"
   },
   {
@@ -571,7 +571,7 @@
     "animation_type": "crawl",
     "svg_id": "tree_snail",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Geochelone_carbonaria_IMG_4978.jpg/400px-Geochelone_carbonaria_IMG_4978.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Geochelone_carbonaria_IMG_4978.jpg/500px-Geochelone_carbonaria_IMG_4978.jpg",
     "photo_credit": "Wikipedia: Red-footed Tortoise"
   },
   {
@@ -594,7 +594,7 @@
     "animation_type": "crawl",
     "svg_id": "leaf_cutter_ant",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Safari_ants_tunnel.jpg/400px-Safari_ants_tunnel.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Safari_ants_tunnel.jpg/500px-Safari_ants_tunnel.jpg",
     "photo_credit": "Wikipedia: Army Ant"
   },
   {
@@ -617,7 +617,7 @@
     "animation_type": "fly",
     "svg_id": "generic_bird",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg/400px-Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg/500px-Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg",
     "photo_credit": "Wikipedia: Hoatzin"
   },
   {
@@ -640,7 +640,7 @@
     "animation_type": "crawl",
     "svg_id": "iguana",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Green_Basilisk%2C_Alajuela%2C_Costa_Rica.jpg/400px-Green_Basilisk%2C_Alajuela%2C_Costa_Rica.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Green_Basilisk%2C_Alajuela%2C_Costa_Rica.jpg/500px-Green_Basilisk%2C_Alajuela%2C_Costa_Rica.jpg",
     "photo_credit": "Wikipedia: Green Basilisk"
   },
   {
@@ -663,7 +663,7 @@
     "animation_type": "hop",
     "svg_id": "capybara",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Chipmunk_with_stuffed_cheeks_in_Prospect_Park_%2805980%29.jpg/400px-Chipmunk_with_stuffed_cheeks_in_Prospect_Park_%2805980%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Chipmunk_with_stuffed_cheeks_in_Prospect_Park_%2805980%29.jpg/500px-Chipmunk_with_stuffed_cheeks_in_Prospect_Park_%2805980%29.jpg",
     "photo_credit": "Wikipedia: Eastern Chipmunk"
   },
   {
@@ -686,7 +686,7 @@
     "animation_type": "crawl",
     "svg_id": "leaf_cutter_ant",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/AVICULARIA_AVICULARIA.JPG/400px-AVICULARIA_AVICULARIA.JPG",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/AVICULARIA_AVICULARIA.JPG/500px-AVICULARIA_AVICULARIA.JPG",
     "photo_credit": "Wikipedia: Pink Toe Tarantula"
   }
 ]

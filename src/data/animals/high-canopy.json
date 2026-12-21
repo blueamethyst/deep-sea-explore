@@ -19,7 +19,7 @@
     "animation_type": "climb",
     "svg_id": "koala",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Koala_climbing_tree.jpg/400px-Koala_climbing_tree.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Koala_climbing_tree.jpg/500px-Koala_climbing_tree.jpg",
     "photo_credit": "Wikipedia: Koala"
   },
   {
@@ -42,7 +42,7 @@
     "animation_type": "climb",
     "svg_id": "red_panda",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Red_Panda%2C_Gentle_Tree-Dweller_of_the_Himalayas.jpg/400px-Red_Panda%2C_Gentle_Tree-Dweller_of_the_Himalayas.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Red_Panda%2C_Gentle_Tree-Dweller_of_the_Himalayas.jpg/500px-Red_Panda%2C_Gentle_Tree-Dweller_of_the_Himalayas.jpg",
     "photo_credit": "Wikipedia: Red Panda"
   },
   {
@@ -65,7 +65,7 @@
     "animation_type": "fly",
     "svg_id": "generic_bird",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg/400px-Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg/500px-Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg",
     "photo_credit": "Wikipedia: Resplendent Quetzal"
   },
   {
@@ -88,7 +88,7 @@
     "animation_type": "swing",
     "svg_id": "spider_monkey",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Hylobates_lar_pair_of_white_and_black_01.jpg/400px-Hylobates_lar_pair_of_white_and_black_01.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Hylobates_lar_pair_of_white_and_black_01.jpg/500px-Hylobates_lar_pair_of_white_and_black_01.jpg",
     "photo_credit": "Wikipedia: Lar Gibbon"
   },
   {
@@ -111,7 +111,7 @@
     "animation_type": "fly",
     "svg_id": "toucan",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg/400px-Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg/500px-Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg",
     "photo_credit": "Wikipedia: Great Hornbill"
   },
   {
@@ -134,7 +134,7 @@
     "animation_type": "fly",
     "svg_id": "morpho_butterfly",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg/400px-Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg/500px-Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg",
     "photo_credit": "Wikipedia: Monarch Butterfly"
   },
   {
@@ -157,7 +157,7 @@
     "animation_type": "fly",
     "svg_id": "generic_bird",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Bubo_bubo_3_%28Martin_Mecnarowski%29.jpg/400px-Bubo_bubo_3_%28Martin_Mecnarowski%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Bubo_bubo_3_%28Martin_Mecnarowski%29.jpg/500px-Bubo_bubo_3_%28Martin_Mecnarowski%29.jpg",
     "photo_credit": "Wikipedia: Eurasian Eagle-Owl"
   },
   {
@@ -180,7 +180,7 @@
     "animation_type": "swing",
     "svg_id": "spider_monkey",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Mono_ardilla_-_Saimiri_sciureus.jpg/400px-Mono_ardilla_-_Saimiri_sciureus.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Mono_ardilla_-_Saimiri_sciureus.jpg/500px-Mono_ardilla_-_Saimiri_sciureus.jpg",
     "photo_credit": "Wikipedia: Common Squirrel Monkey"
   },
   {
@@ -203,7 +203,7 @@
     "animation_type": "fly",
     "svg_id": "red_panda",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Japanese_dwarf_flying_squirrel.jpg/400px-Japanese_dwarf_flying_squirrel.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Japanese_dwarf_flying_squirrel.jpg/500px-Japanese_dwarf_flying_squirrel.jpg",
     "photo_credit": "Wikipedia: Japanese Dwarf Flying Squirrel"
   },
   {
@@ -226,7 +226,7 @@
     "animation_type": "walk",
     "svg_id": "generic_bird",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Gall-dindi.jpg/400px-Gall-dindi.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Gall-dindi.jpg/500px-Gall-dindi.jpg",
     "photo_credit": "Wikipedia: Wild Turkey"
   },
   {
@@ -249,7 +249,7 @@
     "animation_type": "hop",
     "svg_id": "tree_frog",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Blue-poison.dart.frog.and.Yellow-banded.dart.frog.arp.jpg/400px-Blue-poison.dart.frog.and.Yellow-banded.dart.frog.arp.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Blue-poison.dart.frog.and.Yellow-banded.dart.frog.arp.jpg/500px-Blue-poison.dart.frog.and.Yellow-banded.dart.frog.arp.jpg",
     "photo_credit": "Wikipedia: Poison Dart Frog"
   },
   {
@@ -272,7 +272,7 @@
     "animation_type": "climb",
     "svg_id": "capybara",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Tree_kangaroo2.jpg/400px-Tree_kangaroo2.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Tree_kangaroo2.jpg/500px-Tree_kangaroo2.jpg",
     "photo_credit": "Wikipedia: Goodfellow's Tree-kangaroo"
   },
   {
@@ -295,7 +295,7 @@
     "animation_type": "fly",
     "svg_id": "parrot",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Cacatua_galerita_Tas_2.jpg/400px-Cacatua_galerita_Tas_2.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Cacatua_galerita_Tas_2.jpg/500px-Cacatua_galerita_Tas_2.jpg",
     "photo_credit": "Wikipedia: Baby Sulphur-crested Cockatoo"
   },
   {
@@ -318,7 +318,7 @@
     "animation_type": "fly",
     "svg_id": "generic_bird",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Baya_weaver_bird_on_its_nest_%28India%2C_2022%29.jpg/400px-Baya_weaver_bird_on_its_nest_%28India%2C_2022%29.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Baya_weaver_bird_on_its_nest_%28India%2C_2022%29.jpg/500px-Baya_weaver_bird_on_its_nest_%28India%2C_2022%29.jpg",
     "photo_credit": "Wikipedia: Baya Weaver"
   },
   {
@@ -341,7 +341,7 @@
     "animation_type": "fly",
     "svg_id": "firefly",
     "source": "Wikipedia",
-    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Apis_mellifera_Western_honey_bee.jpg/400px-Apis_mellifera_Western_honey_bee.jpg",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Apis_mellifera_Western_honey_bee.jpg/500px-Apis_mellifera_Western_honey_bee.jpg",
     "photo_credit": "Wikipedia: Western Honey Bee"
   }
 ]
