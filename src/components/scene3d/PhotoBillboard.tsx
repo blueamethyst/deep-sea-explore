@@ -18,8 +18,8 @@ function getEdgeMap() {
   g.fillRect(0, 0, 128, 128);
   const grad = g.createRadialGradient(64, 64, 0, 64, 64, 64);
   grad.addColorStop(0, '#fff');
-  grad.addColorStop(0.45, '#fff');
-  grad.addColorStop(0.85, '#000'); // 가장자리를 더 안쪽에서 지워 후광(배경)을 줄인다
+  grad.addColorStop(0.35, '#fff');
+  grad.addColorStop(0.75, '#000'); // 가장자리를 더 안쪽에서 지워 후광(배경)을 줄인다
   grad.addColorStop(1, '#000');
   g.fillStyle = grad;
   g.fillRect(0, 0, 128, 128);
@@ -87,7 +87,7 @@ export default function PhotoBillboard({ photoUrl, sizeM, fallback }: { photoUrl
     camera.getWorldDirection(_f);
     const ang = _f.angleTo(_p.divideScalar(d || 1));
     const lit = d < e.headlightDist ? THREE.MathUtils.smoothstep(0.5 - ang, 0, 0.15) * (1 - d / e.headlightDist) : 0;
-    col.add(_c.copy(WARM).multiplyScalar(lit));
+    col.add(_c.copy(WARM).multiplyScalar(lit * 0.5)); // 가까이서 하얗게 뜨는 후광 억제
     col.r += 0.06; col.g += 0.08; col.b += 0.17; // 완전한 검은 실루엣 방지: 심해에선 물색에 가까운 어두운 청색으로 녹인다
     col.setRGB(Math.min(1, col.r) * 0.9, Math.min(1, col.g) * 0.9, Math.min(1, col.b) * 0.9);
   });

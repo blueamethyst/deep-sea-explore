@@ -108,7 +108,8 @@ export default function SubRig({ inputRef, running, envRef, onState }: Props) {
       camera.getWorldDirection(_fwd);
       // 해저 근처에선 램프를 아래로 기울여 바닥이 원뿔 안에 들어오게 한다
       const nf = THREE.MathUtils.clamp(1 - (camera.position.y - (-SUB.FLOOR_DEPTH / SUB.DEPTH_SCALE - SUB.GROUND_OFFSET)) / 60, 0, 1);
-      if (nf > 0) _fwd.applyAxisAngle(_right.set(1, 0, 0).applyQuaternion(camera.quaternion), -0.3 * nf);
+      env.lampTilt = 0.3 * nf;
+      if (nf > 0) _fwd.applyAxisAngle(_right.set(1, 0, 0).applyQuaternion(camera.quaternion), -env.lampTilt);
       L.target.position.copy(camera.position).addScaledVector(_fwd, 10);
       L.target.updateMatrixWorld();
     }

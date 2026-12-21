@@ -421,6 +421,7 @@ export function HeadlightBeam({ envRef }: { envRef: EnvRef }) {
     const len = e.headlightDist;
     grp.position.copy(camera.position);
     grp.quaternion.copy(camera.quaternion);
+    grp.rotateX(-e.lampTilt); // 램프와 같은 각도로 빔도 아래로
     grp.children[0].position.set(0, -0.5, 0); // 램프를 카메라 약간 아래에
     grp.children[0].scale.set(len * Math.tan(0.5), len, len * Math.tan(0.5));
     m.uniforms.uOpacity.value = THREE.MathUtils.lerp(
