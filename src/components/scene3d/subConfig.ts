@@ -27,7 +27,7 @@ export const SUB = {
   SHAKE_AMP: 0.06,
   PRESSURE_JITTER: 0.004, // 수압 최대일 때 미세 진동 진폭(m)
   BANK_MAX: 0.25, // 라디안
-  PITCH_VISUAL: 0.12,
+  PITCH_MAX: 0.7, // 라디안(40°). 시선이 진행 방향(속도 벡터)을 따라 위아래로 기운다
   SURFACE_WAVE: 0.15,
   SNOW_BASE_SPEED: 0.15,
   // 수중 환경 (실감 1차). 개수는 iPad 기준 상한

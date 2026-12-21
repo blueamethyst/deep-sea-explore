@@ -82,7 +82,7 @@ export default function SubRig({ inputRef, running, envRef, onState }: Props) {
       st.z,
     );
     _euler.set(
-      (st.vy / SUB.MAX_DESCENT) * SUB.PITCH_VISUAL,
+      THREE.MathUtils.clamp(Math.atan2(st.vy, SUB.CRUISE), -SUB.PITCH_MAX, SUB.PITCH_MAX), // 시선 = 실제 진행 방향(수평 순항 + 수직 속도)
       st.yaw,
       -(st.turn / THREE.MathUtils.degToRad(SUB.MAX_TURN_DEG)) * SUB.BANK_MAX,
     );
