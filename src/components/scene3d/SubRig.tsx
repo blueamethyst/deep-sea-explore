@@ -1,0 +1,133 @@
+'use client';
+
+import { useRef, type ReactNode } from 'react';
+import { useFrame } from '@react-three/fiber';
+import * as THREE from 'three';
+import { ZONES } from '@/types/creature';
+import { SUB } from './subConfig';
+import type { SubInput } from './useSubControls';
+
+const MAX_DEPTH = ZONES[ZONES.length - 1].depth_max;
+
+export interface SubState {
+  depth: number; // 표시 수심(m)
+  vspeed: number; // 표시 수직 속도(m/s), + = 하강
+  pitchDeg: number; // 입력 기울기 게이지(도)
+  rollDeg: number;
+  pressure: number; // atm
+  heading: number; // 선체 방향(도, 0~360, 시계방향 증가)
+}
+
+/** 수심(m)에 따른 물 색: 존 배경색 사이를 보간 */
+function waterColor(depth: number, out: THREE.Color): THREE.Color {
+  const i = ZONES.findIndex((z) => depth <= z.depth_max);
+  const z = ZONES[i === -1 ? ZONES.length - 1 : i];
+  const t = THREE.MathUtils.clamp((depth - z.depth_min) / (z.depth_max - z.depth_min), 0, 1);
+  return out.set(z.bg_color_start).lerp(_c2.set(z.bg_color_end), t);
+}
+const _c2 = new THREE.Color();
+const _bg = new THREE.Color();
+const _fwd = new THREE.Vector3();
+const _euler = new THREE.Euler(0, 0, 0, 'YXZ');
+
+/** 파티클 등을 카메라 위치에 붙여 둔다 (이동해도 주변에 계속 떠 있음) */
+export function FollowCamera({ children }: { children: ReactNode }) {
+  const g = useRef<THREE.Group>(null);
+  useFrame(({ camera }) => g.current?.position.copy(camera.position));
+  return <group ref={g}>{children}</group>;
+}
+
+interface Props {
+  inputRef: { current: SubInput };
+  running: boolean;
+  /** 현재 수직속도(월드 m/s, 아래가 -)를 눈송이 등에 공유 */
+  vyRef: { current: number };
+  onState?: (s: SubState) => void; // 약 10Hz
+}
+
+/** 잠수정: 입력 -> 위치·방향 적분, 한계 처리, 카메라·헤드라이트·안개·환경광 연동 */
+export default function SubRig({ inputRef, running, vyRef, onState }: Props) {
+  const light = useRef<THREE.SpotLight>(null);
+  const amb = useRef<THREE.AmbientLight>(null);
+  const s = useRef({ x: 0, y: 0, z: 0, yaw: 0, vy: 0, turn: 0, shake: 0, zone: 0, acc: 0, t: 0 });
+
+  useFrame(({ scene, camera }, rawDt) => {
+    const dt = Math.min(rawDt, 0.1);
+    const st = s.current;
+    st.t += dt;
+    const { pitch, roll } = running ? inputRef.current : { pitch: 0, roll: 0 };
+    const k = 1 - Math.exp(-dt / SUB.SMOOTH_TAU);
+
+    const vyTarget = pitch > 0 ? -pitch * SUB.MAX_DESCENT : -pitch * SUB.MAX_ASCENT;
+    st.vy += (vyTarget - st.vy) * k;
+    st.turn += (roll * THREE.MathUtils.degToRad(SUB.MAX_TURN_DEG) - st.turn) * k;
+    st.yaw -= st.turn * dt; // +y 회전은 좌회전이므로 우회전(roll+)은 yaw 감소
+    if (running) {
+      st.x += -Math.sin(st.yaw) * SUB.CRUISE * dt;
+      st.z += -Math.cos(st.yaw) * SUB.CRUISE * dt;
+      st.y += st.vy * dt;
+    }
+    // 수면 상한 / 해저 하한 (뚫고 나가지 않음)
+    const floorY = -SUB.FLOOR_DEPTH / SUB.DEPTH_SCALE;
+    if (st.y > SUB.SURFACE_Y) { st.y = SUB.SURFACE_Y; st.vy = Math.min(st.vy, 0); }
+    if (st.y < floorY) { st.y = floorY; st.vy = Math.max(st.vy, 0); }
+
+    const depth = -st.y * SUB.DEPTH_SCALE;
+    const zi = Math.max(0, ZONES.findIndex((z) => depth <= z.depth_max));
+    if (zi !== st.zone) { st.zone = zi; st.shake = SUB.SHAKE_S; }
+    st.shake = Math.max(0, st.shake - dt);
+
+    // 카메라: 위치 + 방향(yaw) + 뱅킹/피치 연출 + 진동
+    const jitter = SUB.PRESSURE_JITTER * (depth / MAX_DEPTH) + (st.shake / SUB.SHAKE_S) * SUB.SHAKE_AMP;
+    const wave = depth < 5 ? Math.sin(st.t * 1.5) * SUB.SURFACE_WAVE * (1 - depth / 5) : 0; // 수면 출렁임
+    camera.position.set(
+      st.x + Math.sin(st.t * 47) * jitter,
+      st.y + wave + Math.sin(st.t * 53) * jitter,
+      st.z,
+    );
+    _euler.set(
+      (st.vy / SUB.MAX_DESCENT) * SUB.PITCH_VISUAL,
+      st.yaw,
+      -(st.turn / THREE.MathUtils.degToRad(SUB.MAX_TURN_DEG)) * SUB.BANK_MAX,
+    );
+    camera.quaternion.setFromEuler(_euler);
+
+    // 환경: 색·안개(수심+하강속도), 환경광, 헤드라이트 사거리
+    const c = waterColor(depth, _bg);
+    scene.background = c;
+    const fog = scene.fog as THREE.FogExp2;
+    fog.color.copy(c);
+    fog.density = SUB.FOG_BASE + (depth / MAX_DEPTH) * SUB.FOG_DEPTH_GAIN + (Math.abs(st.vy) / SUB.MAX_DESCENT) * SUB.FOG_SPEED_GAIN;
+    if (amb.current) amb.current.intensity = Math.max(0.05, 1 - depth / 1000);
+    const L = light.current;
+    if (L) {
+      L.distance = THREE.MathUtils.lerp(SUB.HEADLIGHT_SURFACE, SUB.HEADLIGHT_DEEP, Math.min(1, depth / SUB.HEADLIGHT_FULL_DEPTH));
+      L.position.copy(camera.position);
+      camera.getWorldDirection(_fwd);
+      L.target.position.copy(camera.position).addScaledVector(_fwd, 10);
+      L.target.updateMatrixWorld();
+    }
+
+    vyRef.current = SUB.SNOW_BASE_SPEED - st.vy; // 내려가면 눈송이는 위로 빨리 흐른다
+    st.acc += dt;
+    if (onState && st.acc >= 0.1) {
+      st.acc = 0;
+      onState({
+        depth,
+        vspeed: -st.vy * SUB.DEPTH_SCALE,
+        pitchDeg: pitch * SUB.MAX_DEG,
+        rollDeg: roll * SUB.MAX_DEG,
+        pressure: 1 + depth / 10,
+        heading: (((-st.yaw * 180) / Math.PI) % 360 + 360) % 360,
+      });
+    }
+  });
+
+  return (
+    <>
+      <fogExp2 attach="fog" args={['#0EA5E9', SUB.FOG_BASE]} />
+      <ambientLight ref={amb} intensity={1} />
+      <spotLight ref={light} angle={0.5} penumbra={0.6} intensity={60} distance={SUB.HEADLIGHT_SURFACE} color="#fff6d8" />
+    </>
+  );
+}
