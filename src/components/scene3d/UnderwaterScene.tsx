@@ -12,6 +12,8 @@ import { EnvContext, makeEnv } from './envState';
 import { SUB } from './subConfig';
 import type { SubInput } from './useSubControls';
 import { oceanPicker } from './spawn3d';
+import CaptureSystem from './CaptureSystem';
+import type { LiveRef, TargetRef } from './captureState';
 
 interface SceneProps {
   zone: Zone;
@@ -21,15 +23,19 @@ interface SceneProps {
   oceanId?: string;
   season?: string;
   collectedIds?: Set<string>;
-  onDiscover?: (creatureId: string) => void;
+  /** 촬영: 고정된 대상(공유) 과 종 변경 알림 */
+  targetRef?: TargetRef;
+  onTarget?: (id: string | null) => void;
 }
 
 const NO_IDS = new Set<string>();
 const noop = () => {};
+const NO_TARGET: TargetRef = { current: null };
 
-export default function UnderwaterScene({ zone, inputRef, running, onState, oceanId = 'pacific', season = 'summer', collectedIds = NO_IDS, onDiscover = noop }: SceneProps) {
+export default function UnderwaterScene({ zone, inputRef, running, onState, oceanId = 'pacific', season = 'summer', collectedIds = NO_IDS, targetRef = NO_TARGET, onTarget = noop }: SceneProps) {
   const picker = useMemo(() => oceanPicker(allCreatures, zone, oceanId, season, collectedIds), [zone, oceanId, season, collectedIds]);
   const [envRef] = useState(() => ({ current: makeEnv() }));
+  const [liveRef] = useState<LiveRef>(() => ({ current: [] }));
   return (
     <Canvas camera={{ fov: 70, position: [0, 0, 0.01] }} dpr={[1, SUB.DPR_MAX]}>
       <EnvContext.Provider value={envRef}>
@@ -44,11 +50,12 @@ export default function UnderwaterScene({ zone, inputRef, running, onState, ocea
         <CreatureField
           key={zone} /* 존 변경 시 재마운트로 이전 생물 제거 (2D 훅과 동일) */
           picker={picker}
-          onDiscover={onDiscover}
+          liveRef={liveRef}
           maxCount={SUB.MAX_CREATURES}
           spawnMs={SUB.SPAWN_MS}
           schooling
         />
+        <CaptureSystem liveRef={liveRef} targetRef={targetRef} onTarget={onTarget} />
       </EnvContext.Provider>
     </Canvas>
   );

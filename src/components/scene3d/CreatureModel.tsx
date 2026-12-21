@@ -73,7 +73,7 @@ export class LoadBoundary extends Component<{ fallback: ReactNode; children: Rea
 
 interface Props {
   spawn: Spawn3D;
-  onDiscover: (creatureId: string) => void;
+  onDiscover?: (creatureId: string) => void; // 정글(자동 발견) 전용. 바다는 촬영으로 대체
   onGone: (key: string) => void;
 }
 
@@ -110,7 +110,7 @@ export default function CreatureModel({ spawn, onDiscover, onGone }: Props) {
     const d = _to.length();
     if (d > DESPAWN_DIST || age.current > MAX_AGE_S) return onGone(spawn.key);
     o.visible = d < DESPAWN_DIST - 5; // 가시거리 컬링 (프러스텀 컬링은 three 기본)
-    if (!found.current && d - sizeM / 2 < SPOT_RANGE) {
+    if (onDiscover && !found.current && d - sizeM / 2 < SPOT_RANGE) {
       camera.getWorldDirection(_fwd);
       if (_fwd.angleTo(_to.divideScalar(d || 1)) < SPOT_HALF_ANGLE) {
         found.current = true;

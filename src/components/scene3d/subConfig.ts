@@ -58,4 +58,11 @@ export const SUB = {
   SCHOOL_MIN: 3,
   SCHOOL_MAX: 8,
   SCHOOL_MAX_SIZE_CM: 30,
+  // 촬영 (docs/3d-capture-design.md)
+  CAPTURE_RANGE_M: 20,
+  CAPTURE_TOL_DEG: 5, // 조준 허용각. 생물의 시각 반지름 atan((크기/2)/거리) 를 더한다
+  CAPTURE_LOCK_S: 0.25,
+  CAPTURE_UNLOCK_S: 0.2,
+  CAPTURE_COOLDOWN_S: 0.8,
+  CAPTURE_HZ: 10,
 } as const;
