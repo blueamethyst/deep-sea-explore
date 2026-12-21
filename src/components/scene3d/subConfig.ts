@@ -36,7 +36,9 @@ export const SUB = {
   BIO_COUNT: 400,
   PARTICLE_BOX: 20, // 입자가 카메라 주변에서 순환하는 정육면체 한 변(m)
   BIO_START_DEPTH: 700,
-  ROCK_COUNT: 40,
+  ROCK_COUNT: 40, // 절차적 바위(폴백)
+  ROCK_GLB_COUNT: 21, // Poly Haven 바위 GLB 배치 수 (모델당 ~8k 삼각형이라 적게)
+  FLOOR_TILES: 200, // 600m 평면에 모래 텍스처 반복 횟수
   KELP_COUNT: 120,
   REEF_BOX: 60, // 바위·해초가 카메라 주변에서 순환하는 상자 한 변(m)
   KELP_MAX_DEPTH: 250,

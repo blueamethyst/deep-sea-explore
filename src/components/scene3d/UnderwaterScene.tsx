@@ -7,7 +7,7 @@ import { allCreatures } from '@/data/creatures';
 import CreatureField from './CreatureField';
 import SoftParticles from './SoftParticles';
 import SubRig, { type SubState } from './SubRig';
-import { HeadlightBeam, ReefField, SeaFloor, SurfaceCeiling, SurfaceRays } from './UnderwaterEnv';
+import { HeadlightBeam, Reef, SeaFloor, SurfaceCeiling, SurfaceRays } from './UnderwaterEnv';
 import { EnvContext, makeEnv } from './envState';
 import { SUB } from './subConfig';
 import type { SubInput } from './useSubControls';
@@ -37,7 +37,7 @@ export default function UnderwaterScene({ zone, inputRef, running, onState, ocea
         <SurfaceCeiling envRef={envRef} />
         <SurfaceRays envRef={envRef} />
         <SeaFloor />
-        <ReefField envRef={envRef} />
+        <Reef envRef={envRef} />
         <SoftParticles kind="snow" envRef={envRef} />
         <SoftParticles kind="bio" envRef={envRef} />
         <HeadlightBeam envRef={envRef} />
