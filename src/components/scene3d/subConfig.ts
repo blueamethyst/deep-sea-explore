@@ -6,10 +6,10 @@ export const SUB = {
   LPF_ALPHA: 0.15,
   SENSOR_WAIT_MS: 1500, // 이 시간 안에 센서 이벤트가 없으면 조이스틱으로 대체
   // 이동 (월드: 1 unit = 1 m)
-  CRUISE: 2.0,
-  MAX_DESCENT: 4.0,
-  MAX_ASCENT: 2.5,
-  MAX_TURN_DEG: 40, // 도/초
+  CRUISE: 0.8,
+  MAX_DESCENT: 1.6,
+  MAX_ASCENT: 1.2,
+  MAX_TURN_DEG: 28, // 도/초
   SMOOTH_TAU: 0.4, // 입력 변화에 대한 지수 보간 시간상수(초)
   DEPTH_SCALE: 25, // 표시 수심 = 월드 깊이 * 25
   SURFACE_Y: 0,
