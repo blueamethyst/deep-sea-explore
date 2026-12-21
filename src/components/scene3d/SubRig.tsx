@@ -29,6 +29,7 @@ function waterColor(depth: number, out: THREE.Color): THREE.Color {
 const _c2 = new THREE.Color();
 const _bg = new THREE.Color();
 const _fwd = new THREE.Vector3();
+const _right = new THREE.Vector3();
 const _euler = new THREE.Euler(0, 0, 0, 'YXZ');
 
 
@@ -105,6 +106,9 @@ export default function SubRig({ inputRef, running, envRef, onState }: Props) {
       L.distance = THREE.MathUtils.lerp(SUB.HEADLIGHT_SURFACE, SUB.HEADLIGHT_DEEP, Math.min(1, depth / SUB.HEADLIGHT_FULL_DEPTH));
       L.position.copy(camera.position);
       camera.getWorldDirection(_fwd);
+      // 해저 근처에선 램프를 아래로 기울여 바닥이 원뿔 안에 들어오게 한다
+      const nf = THREE.MathUtils.clamp(1 - (camera.position.y - (-SUB.FLOOR_DEPTH / SUB.DEPTH_SCALE - SUB.GROUND_OFFSET)) / 60, 0, 1);
+      if (nf > 0) _fwd.applyAxisAngle(_right.set(1, 0, 0).applyQuaternion(camera.quaternion), -0.3 * nf);
       L.target.position.copy(camera.position).addScaledVector(_fwd, 10);
       L.target.updateMatrixWorld();
     }

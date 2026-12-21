@@ -21,7 +21,7 @@ void main(){
   vec2 u2 = (viewMatrix * vec4(0.,1.,0.,0.)).xy; float l = length(u2);
   u2 = l > 0.2 ? u2 / l : vec2(0.,1.);
   vec2 perp = vec2(-u2.y, u2.x);
-  float s = uSize * (0.5 + iRnd.y);
+  float s = uSize * (0.5 + 1.2 * iRnd.y * iRnd.y * iRnd.y); // 큰 입자는 드물게
   vec2 c = position.xy;
   mv.xy += perp * c.x * s + u2 * c.y * (s + uStreak);
   gl_Position = projectionMatrix * mv;
@@ -30,7 +30,7 @@ void main(){
   // 헤드라이트 원뿔(반각 0.5rad, 사거리 uRange) 안의 입자는 밝게: 빔이 입자로 눈에 보이게 한다
   float cs = dot(mv.xyz / dist, vec3(0.,0.,-1.));
   float lit = smoothstep(cos(0.5), cos(0.3), cs) * max(0., 1. - dist / uRange);
-  vA = (1. - smoothstep(uBox*0.25, uBox*0.5, dist)) * smoothstep(0.3, 1.5, dist) * blink * (1. + uLit * lit);
+  vA = (1. - smoothstep(uBox*0.25, uBox*0.5, dist)) * smoothstep(0.8, 3.0, dist) * blink * (1. + uLit * lit);
 }`;
 const FRAG = `
 uniform vec3 uColor; uniform float uOpacity; varying vec2 vC; varying float vA;
@@ -55,7 +55,7 @@ export default function SoftParticles({ kind, envRef }: { kind: 'snow' | 'bio'; 
   }, [count, bio]);
   const uniforms = useMemo(
     () => ({
-      uCam: { value: new THREE.Vector3() }, uTime: { value: 0 }, uSize: { value: bio ? 0.1 : 0.05 },
+      uCam: { value: new THREE.Vector3() }, uTime: { value: 0 }, uSize: { value: bio ? 0.06 : 0.03 },
       uStreak: { value: 0 }, uBox: { value: SUB.PARTICLE_BOX }, uFall: { value: bio ? 0.02 : 0.12 },
       uBlink: { value: bio ? 1 : 0 }, uRange: { value: 40 }, uLit: { value: 0 }, uColor: { value: new THREE.Color(bio ? '#3dffd0' : '#cfe8ff') }, uOpacity: { value: 0.8 },
     }),
@@ -69,10 +69,10 @@ export default function SoftParticles({ kind, envRef }: { kind: 'snow' | 'bio'; 
     m.uniforms.uTime.value = clock.elapsedTime;
     m.uniforms.uRange.value = e.headlightDist;
     m.uniforms.uLit.value = 1 + 5 * THREE.MathUtils.smoothstep(e.depth, SUB.BEAM_START_DEPTH, SUB.BEAM_FULL_DEPTH);
-    m.uniforms.uStreak.value = Math.min(1.2, Math.abs(e.vy) * (bio ? 0.06 : 0.05));
+    m.uniforms.uStreak.value = Math.min(0.5, Math.abs(e.vy) * (bio ? 0.025 : 0.02));
     m.uniforms.uOpacity.value = bio
-      ? THREE.MathUtils.smoothstep(e.depth, SUB.BIO_START_DEPTH, SUB.BIO_START_DEPTH + 300) * 0.95
-      : 0.9 * Math.max(0.5, 1 - e.depth / 8000);
+      ? THREE.MathUtils.smoothstep(e.depth, SUB.BIO_START_DEPTH, SUB.BIO_START_DEPTH + 300) * 0.6
+      : 0.5 * Math.max(0.5, 1 - e.depth / 8000);
   });
   return (
     <mesh frustumCulled={false} renderOrder={5}>
