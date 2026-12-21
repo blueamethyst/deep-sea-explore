@@ -103,3 +103,21 @@ export function makeSpawn(creature: Subject3D, camPos: THREE.Vector3, camQuat: T
   const speed = THREE.MathUtils.clamp(sizeM * 0.8, 0.3, 4) * (SPEED_FACTOR[creature.animation_type] ?? 1);
   return { key, creature, grounded, sizeM, pos, vel: lateral.multiplyScalar(speed), phase: Math.random() * 6.28 };
 }
+
+/** 소형 어류는 같은 종 3~8마리 무리. 위치·속도는 조금씩 다르고 위상차를 둬 미세하게 엇갈려 헤엄친다 */
+export function makeSchool(
+  creature: Subject3D, camPos: THREE.Vector3, camQuat: THREE.Quaternion, key: string, groundY: number | undefined,
+  min: number, max: number, maxSizeCm: number,
+): Spawn3D[] {
+  const lead = makeSpawn(creature, camPos, camQuat, key, groundY);
+  const swims = creature.animation_type === 'swim_wiggle' || creature.animation_type === 'swim_glide';
+  if (!swims || creature.size_cm > maxSizeCm || lead.grounded) return [lead];
+  const n = min + Math.floor(Math.random() * (max - min + 1));
+  const out = [lead];
+  const r = Math.max(0.6, lead.sizeM * 4);
+  for (let i = 1; i < n; i++) {
+    const off = new THREE.Vector3(Math.random() - 0.5, (Math.random() - 0.5) * 0.7, Math.random() - 0.5).multiplyScalar(2 * r);
+    out.push({ ...lead, key: `${key}_${i}`, pos: lead.pos.clone().add(off), vel: lead.vel.clone().multiplyScalar(0.92 + Math.random() * 0.16), phase: Math.random() * 6.28 });
+  }
+  return out;
+}

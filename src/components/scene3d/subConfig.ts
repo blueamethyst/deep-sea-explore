@@ -17,6 +17,8 @@ export const SUB = {
   // 연출
   HEADLIGHT_SURFACE: 40,
   HEADLIGHT_DEEP: 18,
+  HEADLIGHT_POWER_SURFACE: 60,
+  HEADLIGHT_POWER_DEEP: 400,
   HEADLIGHT_FULL_DEPTH: 4000, // 이 수심에서 사거리가 최단
   FOG_BASE: 0.03,
   FOG_DEPTH_GAIN: 0.08,
@@ -28,4 +30,30 @@ export const SUB = {
   PITCH_VISUAL: 0.12,
   SURFACE_WAVE: 0.15,
   SNOW_BASE_SPEED: 0.15,
+  // 수중 환경 (실감 1차). 개수는 iPad 기준 상한
+  DPR_MAX: 1.5,
+  SNOW_COUNT: 1200,
+  BIO_COUNT: 400,
+  PARTICLE_BOX: 20, // 입자가 카메라 주변에서 순환하는 정육면체 한 변(m)
+  BIO_START_DEPTH: 700,
+  ROCK_COUNT: 40,
+  KELP_COUNT: 120,
+  REEF_BOX: 60, // 바위·해초가 카메라 주변에서 순환하는 상자 한 변(m)
+  KELP_MAX_DEPTH: 250,
+  RAYS_COUNT: 14,
+  RAYS_FADE_DEPTH: 300,
+  CEILING_FADE_DEPTH: 450,
+  TINT_RED_M: 80, // 색 흡수: 채널별 e-폴딩 깊이(m). 빨강이 먼저, 파랑이 마지막
+  TINT_GREEN_M: 350,
+  TINT_BLUE_M: 1200,
+  BEAM_START_DEPTH: 50,
+  BEAM_FULL_DEPTH: 1500,
+  BEAM_MIN: 0.05,
+  BEAM_MAX: 0.6,
+  // 생물 밀도 (UnderwaterScene 에서만 적용, 정글은 기본값 유지)
+  MAX_CREATURES: 24,
+  SPAWN_MS: [700, 1400] as readonly [number, number],
+  SCHOOL_MIN: 3,
+  SCHOOL_MAX: 8,
+  SCHOOL_MAX_SIZE_CM: 30,
 } as const;

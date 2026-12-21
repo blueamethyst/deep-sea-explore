@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import CreatureModel from './CreatureModel';
-import { MAX_CREATURES_3D, makeSpawn, nextSpawnDelayS, type Picker, type Spawn3D } from './spawn3d';
+import { SUB } from './subConfig';
+import { MAX_CREATURES_3D, makeSchool, makeSpawn, nextSpawnDelayS, type Picker, type Spawn3D } from './spawn3d';
 
 interface Props {
   /** 후보 선택 규칙 (oceanPicker / junglePicker). 값이 바뀌어도 리마운트 없이 최신 것을 쓴다 */
@@ -14,18 +15,20 @@ interface Props {
   spawnMs?: readonly [number, number];
   /** 지상 동물을 붙일 바닥의 월드 y (없으면 지상 동물 개념 없음) */
   getGroundY?: () => number;
+  /** 소형 어류를 무리(3~8마리)로 등장시킨다 (바다 전용) */
+  schooling?: boolean;
 }
 
-export default function CreatureField({ picker, onDiscover, maxCount = MAX_CREATURES_3D, spawnMs, getGroundY }: Props) {
+export default function CreatureField({ picker, onDiscover, maxCount = MAX_CREATURES_3D, spawnMs, getGroundY, schooling }: Props) {
   const { camera } = useThree();
   const [list, setList] = useState<Spawn3D[]>([]);
   const listRef = useRef(list);
   const nextAt = useRef(0);
   const seq = useRef(0);
   const last = useRef(new Map<string, number>());
-  const opts = useRef({ picker, maxCount, spawnMs, getGroundY });
+  const opts = useRef({ picker, maxCount, spawnMs, getGroundY, schooling });
   useEffect(() => {
-    opts.current = { picker, maxCount, spawnMs, getGroundY };
+    opts.current = { picker, maxCount, spawnMs, getGroundY, schooling };
   });
 
   useFrame(({ clock }) => {
@@ -38,8 +41,12 @@ export default function CreatureField({ picker, onDiscover, maxCount = MAX_CREAT
     if (!c) return;
     last.current.set(c.id, now);
     const groundY = o.getGroundY?.();
-    const s = makeSpawn(c, camera.position, camera.quaternion, `${c.id}_${++seq.current}`, groundY);
-    listRef.current = [...listRef.current, s];
+    const key = `${c.id}_${++seq.current}`;
+    const room = o.maxCount - listRef.current.length;
+    const group = o.schooling
+      ? makeSchool(c, camera.position, camera.quaternion, key, groundY, SUB.SCHOOL_MIN, SUB.SCHOOL_MAX, SUB.SCHOOL_MAX_SIZE_CM)
+      : [makeSpawn(c, camera.position, camera.quaternion, key, groundY)];
+    listRef.current = [...listRef.current, ...group.slice(0, room)];
     setList(listRef.current);
   });
 

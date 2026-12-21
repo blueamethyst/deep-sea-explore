@@ -1,11 +1,12 @@
 'use client';
 
-import { useRef, type ReactNode } from 'react';
+import { useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { ZONES } from '@/types/creature';
 import { SUB } from './subConfig';
 import type { SubInput } from './useSubControls';
+import type { EnvState } from './envState';
 
 const MAX_DEPTH = ZONES[ZONES.length - 1].depth_max;
 
@@ -30,23 +31,17 @@ const _bg = new THREE.Color();
 const _fwd = new THREE.Vector3();
 const _euler = new THREE.Euler(0, 0, 0, 'YXZ');
 
-/** 파티클 등을 카메라 위치에 붙여 둔다 (이동해도 주변에 계속 떠 있음) */
-export function FollowCamera({ children }: { children: ReactNode }) {
-  const g = useRef<THREE.Group>(null);
-  useFrame(({ camera }) => g.current?.position.copy(camera.position));
-  return <group ref={g}>{children}</group>;
-}
 
 interface Props {
   inputRef: { current: SubInput };
   running: boolean;
-  /** 현재 수직속도(월드 m/s, 아래가 -)를 눈송이 등에 공유 */
-  vyRef: { current: number };
+  /** 환경 컴포넌트(입자·빔·빌보드)가 읽는 공유 상태를 매 프레임 갱신 */
+  envRef: { current: EnvState };
   onState?: (s: SubState) => void; // 약 10Hz
 }
 
 /** 잠수정: 입력 -> 위치·방향 적분, 한계 처리, 카메라·헤드라이트·안개·환경광 연동 */
-export default function SubRig({ inputRef, running, vyRef, onState }: Props) {
+export default function SubRig({ inputRef, running, envRef, onState }: Props) {
   const light = useRef<THREE.SpotLight>(null);
   const amb = useRef<THREE.AmbientLight>(null);
   const s = useRef({ x: 0, y: 0, z: 0, yaw: 0, vy: 0, turn: 0, shake: 0, zone: 0, acc: 0, t: 0 });
@@ -93,14 +88,20 @@ export default function SubRig({ inputRef, running, vyRef, onState }: Props) {
     camera.quaternion.setFromEuler(_euler);
 
     // 환경: 색·안개(수심+하강속도), 환경광, 헤드라이트 사거리
+    // 색 흡수: 빨강 -> 초록 -> 파랑 순으로 사라짐 (환경광·안개·빌보드 색조)
+    const env = envRef.current;
+    env.tint.setRGB(Math.exp(-depth / SUB.TINT_RED_M), Math.exp(-depth / SUB.TINT_GREEN_M), Math.exp(-depth / SUB.TINT_BLUE_M));
     const c = waterColor(depth, _bg);
+    c.r *= 0.5 + 0.5 * env.tint.r; c.g *= 0.5 + 0.5 * env.tint.g; c.b *= 0.5 + 0.5 * env.tint.b;
     scene.background = c;
     const fog = scene.fog as THREE.FogExp2;
     fog.color.copy(c);
     fog.density = SUB.FOG_BASE + (depth / MAX_DEPTH) * SUB.FOG_DEPTH_GAIN + (Math.abs(st.vy) / SUB.MAX_DESCENT) * SUB.FOG_SPEED_GAIN;
-    if (amb.current) amb.current.intensity = Math.max(0.05, 1 - depth / 1000);
+    env.ambient = Math.max(0.05, 1 - depth / 1000);
+    if (amb.current) { amb.current.intensity = env.ambient; amb.current.color.copy(env.tint); }
     const L = light.current;
     if (L) {
+      L.intensity = THREE.MathUtils.lerp(SUB.HEADLIGHT_POWER_SURFACE, SUB.HEADLIGHT_POWER_DEEP, Math.min(1, depth / SUB.HEADLIGHT_FULL_DEPTH)); // 어두울수록 램프를 키워 바닥·바위가 보이게
       L.distance = THREE.MathUtils.lerp(SUB.HEADLIGHT_SURFACE, SUB.HEADLIGHT_DEEP, Math.min(1, depth / SUB.HEADLIGHT_FULL_DEPTH));
       L.position.copy(camera.position);
       camera.getWorldDirection(_fwd);
@@ -108,7 +109,7 @@ export default function SubRig({ inputRef, running, vyRef, onState }: Props) {
       L.target.updateMatrixWorld();
     }
 
-    vyRef.current = SUB.SNOW_BASE_SPEED - st.vy; // 내려가면 눈송이는 위로 빨리 흐른다
+    env.depth = depth; env.vy = st.vy; env.camY = camera.position.y; env.headlightDist = light.current?.distance ?? SUB.HEADLIGHT_SURFACE;
     st.acc += dt;
     if (onState && st.acc >= 0.1) {
       st.acc = 0;

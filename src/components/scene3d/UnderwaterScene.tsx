@@ -1,12 +1,15 @@
 'use client';
 
-import { useMemo, useRef } from 'react';
+import { useMemo, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { type Zone } from '@/types/creature';
 import { allCreatures } from '@/data/creatures';
 import CreatureField from './CreatureField';
-import Particles from './Particles';
-import SubRig, { FollowCamera, type SubState } from './SubRig';
+import SoftParticles from './SoftParticles';
+import SubRig, { type SubState } from './SubRig';
+import { HeadlightBeam, ReefField, SeaFloor, SurfaceCeiling, SurfaceRays } from './UnderwaterEnv';
+import { EnvContext, makeEnv } from './envState';
+import { SUB } from './subConfig';
 import type { SubInput } from './useSubControls';
 import { oceanPicker } from './spawn3d';
 
@@ -26,14 +29,27 @@ const noop = () => {};
 
 export default function UnderwaterScene({ zone, inputRef, running, onState, oceanId = 'pacific', season = 'summer', collectedIds = NO_IDS, onDiscover = noop }: SceneProps) {
   const picker = useMemo(() => oceanPicker(allCreatures, zone, oceanId, season, collectedIds), [zone, oceanId, season, collectedIds]);
-  const snowSpeedRef = useRef(0.15);
+  const [envRef] = useState(() => ({ current: makeEnv() }));
   return (
-    <Canvas camera={{ fov: 70, position: [0, 0, 0.01] }} dpr={[1, 2]}>
-      <SubRig inputRef={inputRef} running={running} vyRef={snowSpeedRef} onState={onState} />
-      <FollowCamera>
-        <Particles speedRef={snowSpeedRef} /> {/* 마린스노우: 하강 속도에 연동 */}
-      </FollowCamera>
-      <CreatureField key={zone} /* 존 변경 시 재마운트로 이전 생물 제거 (2D 훅과 동일) */ picker={picker} onDiscover={onDiscover} />
+    <Canvas camera={{ fov: 70, position: [0, 0, 0.01] }} dpr={[1, SUB.DPR_MAX]}>
+      <EnvContext.Provider value={envRef}>
+        <SubRig inputRef={inputRef} running={running} envRef={envRef} onState={onState} />
+        <SurfaceCeiling envRef={envRef} />
+        <SurfaceRays envRef={envRef} />
+        <SeaFloor />
+        <ReefField envRef={envRef} />
+        <SoftParticles kind="snow" envRef={envRef} />
+        <SoftParticles kind="bio" envRef={envRef} />
+        <HeadlightBeam envRef={envRef} />
+        <CreatureField
+          key={zone} /* 존 변경 시 재마운트로 이전 생물 제거 (2D 훅과 동일) */
+          picker={picker}
+          onDiscover={onDiscover}
+          maxCount={SUB.MAX_CREATURES}
+          spawnMs={SUB.SPAWN_MS}
+          schooling
+        />
+      </EnvContext.Provider>
     </Canvas>
   );
 }
